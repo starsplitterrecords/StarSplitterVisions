@@ -54,6 +54,10 @@ To keep strip art genuinely hidden before release, maintain all unreleased maste
 5. Run npm run check and npm run build in sites/visions.
 6. Review branch preview and PR diff. Do not merge unfinished art or staged sample data.
 
+## Creator decision — 2026-11-15
+
+**FOD_V01_S04 / Artificial Intelligence is a reader test only.** Do not publish this strip, assign a release date, change its `publicationState` to `published`, add it to public `dailyPages`, or commit its unpublished image binaries to a public branch. Keep PR #160 in draft while evaluating the desktop strip and mobile panel reader with private/local assets. The promotional image is supplied, but its use in a public release remains separate from this reader-test decision. A self-contained offline HTML preview and a lightweight web-asset ZIP were generated in the project conversation as alternatives to the larger archival ZIP; neither is deployed.
+
 ## Supplied visual assets — 2026-11-15 intake (not yet published)
 
 - Promotional art supplied by the creator: **1672 x 941 PNG**, approved as the proposed site hero; expected web path `/images/series/forces-of-darkness-llc/hero.jpg`.
