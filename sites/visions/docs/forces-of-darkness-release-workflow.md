@@ -53,3 +53,13 @@ To keep strip art genuinely hidden before release, maintain all unreleased maste
 4. Verify desktop full-strip fit and enlargement, mobile panel-by-panel reading, archive, keyboard navigation, and direct future-number URL clamping.
 5. Run npm run check and npm run build in sites/visions.
 6. Review branch preview and PR diff. Do not merge unfinished art or staged sample data.
+
+## Supplied visual assets — 2026-11-15 intake (not yet published)
+
+- Promotional art supplied by the creator: **1672 x 941 PNG**, approved as the proposed site hero; expected web path `/images/series/forces-of-darkness-llc/hero.jpg`.
+- Strip supplied: **FOD_V01_S04 — Artificial Intelligence** (matches RexPrompt `strips_v01.json`, `page: 4`, five exact dialogue lines). **Do not renumber as strip 001.**
+- The supplied strip is **1536 x 768 PNG**, a web raster rather than the canonical 3600 x 1800 master. Preserve original source and provenance; do not assert print readiness.
+- Web derivative target: `/images/pages/forces-of-darkness-llc/volume-01/strip-004.jpg`. Three mobile crop targets: `strip-004-panel-1.jpg`, `strip-004-panel-2.jpg`, `strip-004-panel-3.jpg`, each **512 x 658**, crop boxes x=0..512, 512..1024, 1024..1536; y=106..764. These preserve the original panel borders, dialogue, and visual beats without upscaling.
+- A local asset-import ZIP and integrity manifest were prepared in the project conversation, but cannot be transferred into GitHub by the connected text-only repository actions. **The public repo does not yet contain the supplied artwork.** Import the exact creator-approved derivatives before approving this PR.
+- `dailyPages` must remain empty until the creator specifies a release date and authorizes publication. Publishing state alone does not hide image files committed to a public branch.
+- Test the mobile reader with the real **512 x 658** crops, not assumed 1200 x 1500 master crops. The reader now displays supplied crop images at their natural aspect ratio.

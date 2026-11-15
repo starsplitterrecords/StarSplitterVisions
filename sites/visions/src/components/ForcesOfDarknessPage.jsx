@@ -29,7 +29,7 @@ export default function ForcesOfDarknessPage({ series, onReadIssue }) {
             <button type="button" className="fod-button primary" onClick={() => latest && onReadIssue(latest.pageNumber)} disabled={!latest}>
               {latest ? "Read Today's Strip" : 'Daily Strips Coming Soon'}
             </button>
-            {first && <button type="button" className="fod-button" onClick={() => onReadIssue(first.pageNumber)}>Start at Strip 001</button>}
+            {first && <button type="button" className="fod-button" onClick={() => onReadIssue(first.pageNumber)}>{'Start at Strip ' + String(first.pageNumber).padStart(3, '0')}</button>}
           </div>
           <p className="fod-schedule">Daily comic · Eastern time · {strips.length} released</p>
         </div>
