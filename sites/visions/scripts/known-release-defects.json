@@ -1,5 +1,5 @@
 {
   "schemaVersion": 1,
-  "description": "Historical D3 reader defects reconciled against current released binaries; source-PDF Stardust page 020 replacement awaits native-size review and strict release audit.",
+  "description": "Historical D3 reader defects reconciled against current released binaries. No open release defects are registered.",
   "defects": {}
 }
