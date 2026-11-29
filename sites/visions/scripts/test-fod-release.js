@@ -48,7 +48,7 @@ test('New York release day changes after midnight, not UTC midnight', () => {
 
 // The approved test artwork is canonical strip S04, not the first numbered strip.
 test('sparse sequence retains the real first page number', () => {
-  const sparse = [{ pageNumber: 4, title: 'Artificial Intelligence', releaseDate: '2026-11-15', publicationState: 'published', image: '/images/pages/forces-of-darkness-llc/volume-01/strip-004.jpg' }]
+  const sparse = [{ pageNumber: 4, title: 'Artificial Intelligence', releaseDate: '2026-11-15', publicationState: 'published', image: '/images/pages/forces-of-darkness-llc/strip-004.png' }]
   assert.deepEqual(getReleasedPages(sparse, '2026-11-15').map((page) => page.pageNumber), [4])
   assert.equal(getLatestReleasedPage(sparse, '2026-11-15').pageNumber, 4)
 })

@@ -314,6 +314,10 @@ const publicImageFiles = walkFiles(repoPath('public', 'images'))
 publicImageFiles.forEach((runtimePath) => {
   if (!referencedRuntimeImages.has(runtimePath)) {
     warnings.push(`public image is not referenced by managed content: ${runtimePath}`)
+    // Forces of Darkness strips are added on their release day only; an unlisted strip file would be a preload.
+    if (runtimePath.startsWith('/images/pages/forces-of-darkness-llc/')) {
+      errors.push(`${runtimePath} is not a released Forces of Darkness strip; strips are added on their release day only`)
+    }
   }
 })
 

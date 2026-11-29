@@ -85,7 +85,8 @@ for(const file of walk(registry).filter(p=>p.endsWith('.json'))){
  for(const p of s.dailyPages||[]){
   if(!p.image?.startsWith('/images/pages/'))continue
   referenced++
-  if(!publishedPaths.has(p.image)){failures.push(path.basename(file)+': missing published daily-page image '+p.image);unmatched++}
+  // Daily strips (e.g. Forces of Darkness PNG masters) live outside the page-###.jpg layout; require the file to exist.
+  if(!publishedPaths.has(p.image)&&!fs.existsSync(path.join(site,'public',p.image.slice(1)))){failures.push(path.basename(file)+': missing published daily-page image '+p.image);unmatched++}
  }
  for(const release of s.releases||[]){
   if(!release.externalLink?.startsWith('/issues/'))continue

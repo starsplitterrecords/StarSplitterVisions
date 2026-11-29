@@ -2,42 +2,38 @@
 
 This series uses the existing Visions React website and Pages CMS. The public path is /series/forces-of-darkness-llc and each strip opens at /read/forces-of-darkness-llc/N.
 
+## Publisher decisions — 2026-11-29
+
+- Strips are added to this public repository on their release day only. Unreleased strips are never preloaded, staged on a branch, or committed early.
+- One continuous strip number runs across volumes: the approved Volume 01 strips in reading order, then Volume 02. Numbers 1–22 cover the approved set (V01 S01, S08, S09, S12, S14, S15, S16, S17, S18, S20, S21, S22, S23; V02 S01–S09).
+- Release starts 2026-12-01, one strip per day, on US Eastern dates.
+- Mobile reading uses three panel crops measured on each approved file. The crops are the source pixels, not resized.
+- The provisional SVG wordmark stays for now.
+
 ## Source and art geometry
 
-- The RexPrompt recipe uses IDs such as FOD_V01_S01.
-- Full master: 3600 × 1800 pixels (2:1), including the 300-pixel masthead.
-- Panels: three 1200 × 1500-pixel crops from x=0,1200,2400, y=300, in reading order.
-- Canonical published art: sites/visions/public/images/pages/forces-of-darkness-llc/volume-01/strip-001.jpg and optional strip-001-panel-1.jpg through strip-001-panel-3.jpg.
-- Browser image paths start at /images/...; never use /public/... in content JSON.
+- Approved sources are the RexPrompt production drafts listed in production/drafts/manifest.json (seriesId forces-of-darkness-llc, status approved-production-draft). The approved files are 1774 × 887 PNG: a masthead on top and three bordered panels separated by light gutters. Panel widths differ from strip to strip.
+- Published master: /images/pages/forces-of-darkness-llc/strip-NNN.png, a byte-for-byte copy of the approved PNG.
+- Mobile panels: /images/pages/forces-of-darkness-llc/strip-NNN-panel-1.png to -panel-3.png. These are measured per strip and cropped from the source pixels without resizing. The reader shows them at their natural size or smaller.
+- The paths carry no volume. NNN is the continuous strip number.
 - The series JSON is at sites/visions/src/content/series/forces-of-darkness-llc.json.
-- Approved poster and character images currently in the ChatGPT Library have not been uploaded into the repository; the included SVG wordmark is provisional.
 
-## Record format
+## Release schedule and daily release
 
-Each approved strip gets a dailyPages object with pageNumber, title (optional), releaseDate in YYYY-MM-DD form, publicationState, image, and optional panelImages of exactly three portrait crops.
+- sites/visions/content/fod-release-schedule.json maps each strip number to its release date, RexPrompt recipe ID, title, source path, SHA-256 and git blob SHA. It holds no images. Strips 1–22 run from 2026-12-01 to 2026-12-22.
+- On a release day, from sites/visions:
 
-Example JSON:
+      node scripts/release-fod-strip.mjs --source <RexPrompt>/production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s01.png --number 1 --date 2026-12-01
 
-    {
-      "pageNumber": 1,
-      "title": "A Quarterly Review",
-      "releaseDate": "2026-12-01",
-      "publicationState": "scheduled",
-      "image": "/images/pages/forces-of-darkness-llc/volume-01/strip-001.jpg",
-      "panelImages": [
-        "/images/pages/forces-of-darkness-llc/volume-01/strip-001-panel-1.jpg",
-        "/images/pages/forces-of-darkness-llc/volume-01/strip-001-panel-2.jpg",
-        "/images/pages/forces-of-darkness-llc/volume-01/strip-001-panel-3.jpg"
-      ]
-    }
+  or release everything that is due and not yet released:
 
-States:
+      node scripts/release-fod-strip.mjs --due --rexprompt-root <RexPrompt checkout at main>
 
-- draft or hidden: never appear in public daily reader, archive, or series preview.
-- scheduled: appear only on/after releaseDate.
-- published or absent (legacy pages): also require releaseDate to have arrived.
-- The calendar uses America/New_York local dates.
-- A direct /read URL is clamped to the released list; it cannot open future strips through reader navigation.
+  The script refuses any of the following: a date in the future relative to today in US Eastern time, a number or date that differs from the schedule, a source whose SHA-256 differs from the schedule, a number that does not follow the last released strip, and a number that already exists with different data. Running it again for a released strip changes nothing.
+- It copies the master unchanged and writes the three panel crops. It then appends one published dailyPages entry with the pageNumber, the schedule title, the releaseDate, publicationState "published", the image and the panelImages.
+- Then run npm run check and npm run build, commit only the new strip files and the series JSON change, and push to main. Vercel deploys main. Afterwards, verify /series/forces-of-darkness-llc and /read/forces-of-darkness-llc/N on the public site.
+- npm run check fails if any file under /images/pages/forces-of-darkness-llc/ is not referenced by a released dailyPages entry. This blocks preloading.
+- Strips approved later need a schedule extension from the publisher. They take the next free numbers.
 
 ## Important confidentiality limit
 
@@ -47,18 +43,17 @@ To keep strip art genuinely hidden before release, maintain all unreleased maste
 
 ## Test and merge checklist
 
-1. Import approved poster from Library to public/images/series/forces-of-darkness-llc and update hero and homepage cover references in the series JSON.
-2. Upload at least one approved 2:1 master plus optional panel crops.
-3. Add its due releaseDate to dailyPages.
-4. Verify desktop full-strip fit and enlargement, mobile panel-by-panel reading, archive, keyboard navigation, and direct future-number URL clamping.
-5. Run npm run check and npm run build in sites/visions.
-6. Review branch preview and PR diff. Do not merge unfinished art or staged sample data.
+1. (Deferred by the publisher on 2026-11-29: the provisional SVG wordmark stays.) Import the approved poster later.
+2. Do not commit strip art to the PR branch. Exercise the reader locally with a temporary copy of the site and the release script.
+3. Verify desktop full-strip fit and enlargement, mobile panel-by-panel reading, archive, keyboard navigation, and direct future-number URL clamping.
+4. Run npm run check and npm run build in sites/visions.
+5. Review branch preview and PR diff. Do not merge unfinished art or staged sample data.
 
-## Creator decision — 2026-11-15
+## Creator decision — 2026-11-15 (superseded by the 2026-11-29 decisions above)
 
 **FOD_V01_S04 / Artificial Intelligence is a reader test only.** Do not publish this strip, assign a release date, change its `publicationState` to `published`, add it to public `dailyPages`, or commit its unpublished image binaries to a public branch. Keep PR #160 in draft while evaluating the desktop strip and mobile panel reader with private/local assets. The promotional image is supplied, but its use in a public release remains separate from this reader-test decision. A self-contained offline HTML preview and a lightweight web-asset ZIP were generated in the project conversation as alternatives to the larger archival ZIP; neither is deployed.
 
-## Supplied visual assets — 2026-11-15 intake (not yet published)
+## Supplied visual assets — 2026-11-15 intake (historical; superseded by the 2026-11-29 decisions above)
 
 - Promotional art supplied by the creator: **1672 x 941 PNG**, approved as the proposed site hero; expected web path `/images/series/forces-of-darkness-llc/hero.jpg`.
 - Strip supplied: **FOD_V01_S04 — Artificial Intelligence** (matches RexPrompt `strips_v01.json`, `page: 4`, five exact dialogue lines). **Do not renumber as strip 001.**
