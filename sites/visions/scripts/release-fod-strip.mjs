@@ -278,7 +278,17 @@ export function releaseStrip({ siteRoot = SITE_ROOT, source, number, date, today
   })
   if (!existing) {
     series.dailyPages = [...pages, entry].sort((a, b) => a.pageNumber - b.pageNumber)
+    // The first released strip moves the series out of "In Development" / "Coming next".
+    if (series.status === 'coming-soon') series.status = 'active'
     writeFileAtomic(seriesFile, JSON.stringify(series, null, 2) + '\n')
+    const homepageFile = path.join(siteRoot, 'src', 'content', 'homepage.json')
+    if (fs.existsSync(homepageFile)) {
+      const homepage = readJson(homepageFile)
+      if ((homepage.comingNext || []).includes(SERIES_SLUG)) {
+        homepage.comingNext = homepage.comingNext.filter((slug) => slug !== SERIES_SLUG)
+        writeFileAtomic(homepageFile, JSON.stringify(homepage, null, 2) + '\n')
+      }
+    }
   }
   return { number, recipeId: planned.recipeId, date, alreadyReleased: Boolean(existing) && written.length === 0, written, entryAdded: !existing, panels: boxes }
 }

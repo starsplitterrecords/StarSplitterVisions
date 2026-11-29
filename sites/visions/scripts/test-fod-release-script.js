@@ -37,7 +37,8 @@ function tempSite(strips) {
   fs.mkdirSync(path.join(root, 'content'))
   fs.mkdirSync(path.join(root, 'src', 'content', 'series'), { recursive: true })
   fs.writeFileSync(path.join(root, 'content', 'fod-release-schedule.json'), JSON.stringify({ strips }))
-  fs.writeFileSync(path.join(root, 'src', 'content', 'series', 'forces-of-darkness-llc.json'), JSON.stringify({ slug: 'forces-of-darkness-llc', dailyPages: [] }, null, 2) + '\n')
+  fs.writeFileSync(path.join(root, 'src', 'content', 'series', 'forces-of-darkness-llc.json'), JSON.stringify({ slug: 'forces-of-darkness-llc', status: 'coming-soon', dailyPages: [] }, null, 2) + '\n')
+  fs.writeFileSync(path.join(root, 'src', 'content', 'homepage.json'), JSON.stringify({ comingNext: ['forces-of-darkness-llc', 'sunforge-outlaw'] }, null, 2) + '\n')
   return root
 }
 
@@ -87,6 +88,9 @@ test('release copies the master unchanged, writes source-pixel crops, appends on
     image: '/images/pages/forces-of-darkness-llc/strip-001.png',
     panelImages: [1, 2, 3].map((n) => '/images/pages/forces-of-darkness-llc/strip-001-panel-' + n + '.png'),
   }])
+
+  assert.equal(readSeries(root).status, 'active')
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root, 'src', 'content', 'homepage.json'), 'utf8')).comingNext, ['sunforge-outlaw'])
 
   const again = releaseStrip({ siteRoot: root, source, number: 1, date: '2026-12-01', today: '2026-12-05' })
   assert.equal(again.alreadyReleased, true)
