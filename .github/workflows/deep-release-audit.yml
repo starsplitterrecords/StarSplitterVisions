@@ -1,4 +1,5 @@
 name: Deep Release Validation and Source Forensics
+# Manual release audit. Since 2026-11-28 it also runs the published-JPEG and page-geometry audits.
 on:
   workflow_dispatch:
 permissions:
@@ -25,7 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run check && npm run build
       - run: python -m pip install pillow pymupdf
-      - name: Run strict published-release validation (must visibly report six damaged images)
+      - name: Run strict published-release validation
         shell: bash
         run: |
           set +e
@@ -41,6 +42,14 @@ jobs:
       - name: Probe every reader/series route and release binary on deployed site
         continue-on-error: true
         run: python scripts/deep-release-audit.py --expect-known --live --report /tmp/release-audit/live.json
+      - name: Decode every published reader JPEG completely
+        continue-on-error: true
+        run: |
+          node scripts/audit-published-jpegs.cjs --json
+          cp published-jpeg-audit.json /tmp/release-audit/ || true
+      - name: Measure published page geometry
+        continue-on-error: true
+        run: node scripts/audit-published-page-geometry.js --out /tmp/release-audit/page-geometry.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
