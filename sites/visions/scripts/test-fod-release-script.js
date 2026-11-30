@@ -105,15 +105,16 @@ test('release copies the master unchanged, writes source-pixel crops, appends on
   assert.deepEqual(readSeries(root).dailyPages.map((p) => p.pageNumber), [1, 2])
 })
 
-test('schedule numbers strips continuously, one per Eastern day from 2026-12-01', () => {
-  assert.equal(schedule.strips.length, 22)
+test('schedule numbers strips continuously in reading order, one per Eastern day from 2026-12-01', () => {
+  assert.equal(schedule.strips.length, 18)
   schedule.strips.forEach((strip, i) => {
     assert.equal(strip.number, i + 1)
     assert.equal(strip.releaseDate, new Date(Date.UTC(2026, 11, 1 + i)).toISOString().slice(0, 10))
+    // Reading order: strip N is Volume 01 strip N; the schedule stops before the unapproved S19.
+    assert.equal(strip.recipeId, 'FOD_V01_S' + String(i + 1).padStart(2, '0'))
     assert.match(strip.sha256, /^[0-9a-f]{64}$/)
+    assert.match(strip.gitBlobSha, /^[0-9a-f]{40}$/)
   })
-  assert.equal(schedule.strips[0].recipeId, 'FOD_V01_S01')
-  assert.equal(schedule.strips[13].recipeId, 'FOD_V02_S01')
 })
 
 // Measures one real approved strip when a RexPrompt checkout is available. The
