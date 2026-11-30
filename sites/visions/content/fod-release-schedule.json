@@ -1,10 +1,10 @@
 {
   "seriesId": "forces-of-darkness-llc",
   "purpose": "Daily release schedule for The Forces of Darkness, LLC. Lists approved RexPrompt sources only; strip images are added to the public site on their release day by scripts/release-fod-strip.mjs and are never preloaded.",
-  "decision": "Publisher decision 2026-11-29: release on Eastern dates from 2026-12-01, one strip per day; one continuous strip number across volumes in reading order (Volume 01, then Volume 02).",
+  "decision": "Publisher decision 2026-11-29: release on Eastern dates from 2026-12-01, one strip per day; one continuous strip number across volumes in reading order (Volume 01, then Volume 02). The schedule runs only through the contiguous run of approved strips in reading order (V01 S01-S18); later strips are added when the gap at V01 S19 is approved, so no number is skipped.",
   "sourceRepository": "starsplitterrecords/rexprompt",
   "sourceManifest": "production/drafts/manifest.json",
-  "sourceCommit": "8b7b1ba1bb86ae07275db6435981a395c79bf066",
+  "sourceCommit": "75609832dcca86291d92e6dc017306b4ac5de3ec",
   "timeZone": "America/New_York",
   "strips": [
     {
@@ -21,6 +21,72 @@
     {
       "number": 2,
       "releaseDate": "2026-12-02",
+      "recipeId": "FOD_V01_S02",
+      "title": "A/B Testing",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s02.png",
+      "sha256": "0503a38e3166f6591d58515fe496dcbb99323840624d5a9bc6fb458b65c1e66d",
+      "gitBlobSha": "8f352ddded7c5397720437c460512e64683ea525",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 3,
+      "releaseDate": "2026-12-03",
+      "recipeId": "FOD_V01_S03",
+      "title": "Emergency Procedures",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s03.png",
+      "sha256": "82e09c540d09c1007553131684446d11f4672c1e3d0ec823c16e651450f5e10c",
+      "gitBlobSha": "aaba57a8e7a27588d834a6eca2d6dcefc20157bd",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 4,
+      "releaseDate": "2026-12-04",
+      "recipeId": "FOD_V01_S04",
+      "title": "Artificial Intelligence",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s04.png",
+      "sha256": "5865ef130e4cab6124d7b9d7a3ebeb0d8b536f15d8d3da23427eef60ea8e0108",
+      "gitBlobSha": "db21be8210255dabe075c0fbd60fb5f45425319f",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 5,
+      "releaseDate": "2026-12-05",
+      "recipeId": "FOD_V01_S05",
+      "title": "Unintended Empathy",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s05.png",
+      "sha256": "f407bf8ed8370a7605870345edee0d25ccbc1ec3ab4f1b6cf2c4a6f7d0b57522",
+      "gitBlobSha": "b9619b16396062bd8db4811be0d6de711f00c2f3",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 6,
+      "releaseDate": "2026-12-06",
+      "recipeId": "FOD_V01_S06",
+      "title": "Personal Property",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s06.png",
+      "sha256": "625720771d2637d32b8b668986aa6fe17ee61028c798a8a948609d98dcc7c6f7",
+      "gitBlobSha": "e825ff382d4bffb198c8804b41b6c4bead8cb5a0",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 7,
+      "releaseDate": "2026-12-07",
+      "recipeId": "FOD_V01_S07",
+      "title": "The Undo Spell",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s07.png",
+      "sha256": "47f8185c1d86421d50d1b62c1bff7c6732bf012a3e91849fe1d6f6f35dbc17d1",
+      "gitBlobSha": "9b7b75a7bc7207472f34dd60f8d83467e927e8bc",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 8,
+      "releaseDate": "2026-12-08",
       "recipeId": "FOD_V01_S08",
       "title": "Supply Chain",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s08.png",
@@ -30,8 +96,8 @@
       "height": 887
     },
     {
-      "number": 3,
-      "releaseDate": "2026-12-03",
+      "number": 9,
+      "releaseDate": "2026-12-09",
       "recipeId": "FOD_V01_S09",
       "title": "Distribution Strategy",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s09.png",
@@ -41,8 +107,30 @@
       "height": 887
     },
     {
-      "number": 4,
-      "releaseDate": "2026-12-04",
+      "number": 10,
+      "releaseDate": "2026-12-10",
+      "recipeId": "FOD_V01_S10",
+      "title": "The Elven Wall",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s10.png",
+      "sha256": "cd86f34077c1de6dc878f90277dfbe4d6427644e33dfc0e319b61e03ac10e770",
+      "gitBlobSha": "1e9634d35e19c5966b0061d96a192801f4473231",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 11,
+      "releaseDate": "2026-12-11",
+      "recipeId": "FOD_V01_S11",
+      "title": "Elven Appreciation",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s11.png",
+      "sha256": "d203db820a8d6cf2ca97ce7766dd54aaec2ed553c0426c47ff36235b001ba336",
+      "gitBlobSha": "2e783f4a63f1ce9930821e8e8564ef2f0700b2d3",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 12,
+      "releaseDate": "2026-12-12",
       "recipeId": "FOD_V01_S12",
       "title": "Family Business",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s12.png",
@@ -52,8 +140,19 @@
       "height": 887
     },
     {
-      "number": 5,
-      "releaseDate": "2026-12-05",
+      "number": 13,
+      "releaseDate": "2026-12-13",
+      "recipeId": "FOD_V01_S13",
+      "title": "The Believers",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s13.png",
+      "sha256": "37400c5c97a0586237945721030de0f996b80234dcf1fd812d852009390e43f8",
+      "gitBlobSha": "fdb5c86d76e422bea4098fba91208314e631981d",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 14,
+      "releaseDate": "2026-12-14",
       "recipeId": "FOD_V01_S14",
       "title": "Missed Connection",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s14.png",
@@ -63,8 +162,8 @@
       "height": 887
     },
     {
-      "number": 6,
-      "releaseDate": "2026-12-06",
+      "number": 15,
+      "releaseDate": "2026-12-15",
       "recipeId": "FOD_V01_S15",
       "title": "Voluntary Service Day",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s15.png",
@@ -74,8 +173,8 @@
       "height": 887
     },
     {
-      "number": 7,
-      "releaseDate": "2026-12-07",
+      "number": 16,
+      "releaseDate": "2026-12-16",
       "recipeId": "FOD_V01_S16",
       "title": "Product Recall",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s16.png",
@@ -85,8 +184,8 @@
       "height": 887
     },
     {
-      "number": 8,
-      "releaseDate": "2026-12-08",
+      "number": 17,
+      "releaseDate": "2026-12-17",
       "recipeId": "FOD_V01_S17",
       "title": "Water Damage",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s17.png",
@@ -96,156 +195,13 @@
       "height": 887
     },
     {
-      "number": 9,
-      "releaseDate": "2026-12-09",
+      "number": 18,
+      "releaseDate": "2026-12-18",
       "recipeId": "FOD_V01_S18",
       "title": "Pension Liabilities",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s18.png",
       "sha256": "3eb669bf654ae5296d69894bf0449fa2eabf926c8bc232c3f4765b1e96fe072f",
       "gitBlobSha": "2d4a8b1c5c12397ae6c6a70ffb497541c068bbda",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 10,
-      "releaseDate": "2026-12-10",
-      "recipeId": "FOD_V01_S20",
-      "title": "Employee Retention",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s20.png",
-      "sha256": "d21cf83438316a2f5534fadee0294a91d399cb272994d038f18536cf0f51b08c",
-      "gitBlobSha": "9a0c7a06c5d2e8011b0c24133ec775c98ed10861",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 11,
-      "releaseDate": "2026-12-11",
-      "recipeId": "FOD_V01_S21",
-      "title": "Dungeon Signage",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s21.png",
-      "sha256": "3c96b260fa27a20e8429a13b2b7a67e15966a64e84868737321e07c2efd6797b",
-      "gitBlobSha": "88ab58de37220ffd9fffcc687b4368b41d31bad8",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 12,
-      "releaseDate": "2026-12-12",
-      "recipeId": "FOD_V01_S22",
-      "title": "The Clerical Error",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s22.png",
-      "sha256": "a5f14e2be570293bea040d8ac7d36bb7684b23e0471c6a568a93deba6df597a3",
-      "gitBlobSha": "735417184b8d883fee5c743c4b28af13d42e515e",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 13,
-      "releaseDate": "2026-12-13",
-      "recipeId": "FOD_V01_S23",
-      "title": "Community Outreach",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s23.png",
-      "sha256": "5b28d68e70993f79a2ed9cbae45a666b792c76b83114858a094f8522ea1f3385",
-      "gitBlobSha": "25208de341d7f7ed9cba42ff295cf8beba098ba0",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 14,
-      "releaseDate": "2026-12-14",
-      "recipeId": "FOD_V02_S01",
-      "title": "Boarding Music",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s01.png",
-      "sha256": "3616deacf2018d40ce3ae879b26a17491550c569cb17dc0cbf90473c99419d0e",
-      "gitBlobSha": "85afa2719a27526fe30fbe9f93d64ba9305b7de9",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 15,
-      "releaseDate": "2026-12-15",
-      "recipeId": "FOD_V02_S02",
-      "title": "Performance Review",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s02.png",
-      "sha256": "398fc8e62bf91b9f8b7d07318f76aadfc45ee6090dbcdc1bc781f0975825a332",
-      "gitBlobSha": "103740c8dc9e2fac58fdcc6bd1804b962e222c15",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 16,
-      "releaseDate": "2026-12-16",
-      "recipeId": "FOD_V02_S03",
-      "title": "Insurance Coverage",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s03.png",
-      "sha256": "7409cbed14b7394374757cd9e7ffc7c04da287d225c379c7a36d5d37380a33d3",
-      "gitBlobSha": "418b157059d439fe70f4809180bb5e7593189c59",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 17,
-      "releaseDate": "2026-12-17",
-      "recipeId": "FOD_V02_S04",
-      "title": "The Waiting List",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s04.png",
-      "sha256": "12fd1fa9d56bfbc4979f21594c130383e32309537956a7612bb121dd3397c399",
-      "gitBlobSha": "dbf7d126b88187584f7754daca8b55629742ca51",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 18,
-      "releaseDate": "2026-12-18",
-      "recipeId": "FOD_V02_S05",
-      "title": "The Reorganization",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s05.png",
-      "sha256": "b9616c2e07366f84cf9ab38b9c21cb06f919ea6aea3d456a6273b89b645db864",
-      "gitBlobSha": "187ea8dbeb004272ca8d5ef237c74d4daaf9b17d",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 19,
-      "releaseDate": "2026-12-19",
-      "recipeId": "FOD_V02_S06",
-      "title": "Grov's Vacation",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s06.png",
-      "sha256": "6ec65f015effdd07b17b38181b47f72c9ba9f8c1a759f67df555c31b669126f4",
-      "gitBlobSha": "5884434545c5a8cb2aabcfe410ecb57ba902762d",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 20,
-      "releaseDate": "2026-12-20",
-      "recipeId": "FOD_V02_S07",
-      "title": "Brand Recognition",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s07.png",
-      "sha256": "1e2b74242cacc6a115bc525c96d1a31ce113b8cea25eb795da07fd2576afec4a",
-      "gitBlobSha": "7d7cce48f0cc865bf248def57135bcf000e0c993",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 21,
-      "releaseDate": "2026-12-21",
-      "recipeId": "FOD_V02_S08",
-      "title": "Conflict Resolution",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s08.png",
-      "sha256": "57966f9ab4d2b3ba13167771ffb89027712d2b05f2c51a36bf511f592027ab75",
-      "gitBlobSha": "5278f1448af199969b9aa9d8f9614ec64fb39f7b",
-      "width": 1774,
-      "height": 887
-    },
-    {
-      "number": 22,
-      "releaseDate": "2026-12-22",
-      "recipeId": "FOD_V02_S09",
-      "title": "Recurring Revenue",
-      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s09.png",
-      "sha256": "17752f26a09bdab35c58cecdd1e0a3d99696bc200dc384a77ecec84f351a2887",
-      "gitBlobSha": "5447ce351efff4dbc8bd43320b9d004e9601ec00",
       "width": 1774,
       "height": 887
     }
