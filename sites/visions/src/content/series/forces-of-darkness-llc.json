@@ -5,7 +5,7 @@
   "tagline": "Spreading darkness. Missing targets.",
   "atmosphere": "Evil enterprise meets everyday office dysfunction.",
   "description": "Raids, curses, dungeons, and impossible growth targets. An orc workforce, a dragon manager, necromancer HR, and one reluctant knight try to keep a genuinely evil fantasy enterprise running.",
-  "status": "coming-soon",
+  "status": "active",
   "developmentStatus": "Daily comic production",
   "worldLabel": "Dark Fantasy Workplace Comedy",
   "currentRelease": "Daily Strips",
@@ -32,7 +32,20 @@
     "Middle management"
   ],
   "releases": [],
-  "dailyPages": [],
+  "dailyPages": [
+    {
+      "pageNumber": 1,
+      "title": "The Postmortem",
+      "releaseDate": "2026-12-01",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-001.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-001-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-001-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-001-panel-3.png"
+      ]
+    }
+  ],
   "extrasTitle": "Corporate Archives",
   "extras": [],
   "audioTitle": "Company Soundtrack",
