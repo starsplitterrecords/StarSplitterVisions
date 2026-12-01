@@ -65,15 +65,7 @@
     { "pageNumber": 15, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-015.jpg" },
     { "pageNumber": 16, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-016.jpg" },
     { "pageNumber": 17, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-017.jpg" },
-    { "pageNumber": 18, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-018.jpg" },
-    { "pageNumber": 19, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-019.jpg" },
-    { "pageNumber": 20, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-020.jpg" },
-    { "pageNumber": 21, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-021.jpg" },
-    { "pageNumber": 22, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-022.jpg" },
-    { "pageNumber": 23, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-023.jpg" },
-    { "pageNumber": 24, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-024.jpg" },
-    { "pageNumber": 25, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-025.jpg" },
-    { "pageNumber": 26, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-026.jpg" }
+    { "pageNumber": 18, "releaseDate": "2026-08-22", "image": "/images/pages/vikings-2026/issue-01/page-018.jpg" }
   ],
   "extrasTitle": "Recovered Artifacts",
   "audioTitle": "Signal Audio"
