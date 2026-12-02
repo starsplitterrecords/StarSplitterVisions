@@ -44,6 +44,18 @@
         "/images/pages/forces-of-darkness-llc/strip-001-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-001-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "A/B Testing",
+      "releaseDate": "2026-12-02",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-002.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-002-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-002-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-002-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
