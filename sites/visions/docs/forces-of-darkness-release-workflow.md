@@ -5,7 +5,7 @@ This series uses the existing Visions React website and Pages CMS. The public pa
 ## Publisher decisions — 2026-11-29
 
 - Strips are added to this public repository on their release day only. Unreleased strips are never preloaded, staged on a branch, or committed early.
-- One continuous strip number runs across volumes in reading order: Volume 01, then Volume 02. The schedule covers only the contiguous run of approved strips from V01 S01, so no number is skipped. As of 2026-11-30 that is V01 S01–S18 (strips 1–18); V01 S19 is not yet approved, so the approved V01 S20–S23 and V02 S01–S09 wait until it is.
+- One continuous strip number runs across volumes in reading order: Volume 01, then Volume 02. The schedule covers only the contiguous run of approved strips from V01 S01, so no number is skipped. As of 2026-12-01 that is V01 S01–S24 (strips 1–24); V01 S25 is not yet approved, so later approved strips wait until it is.
 - Release starts 2026-12-01, one strip per day, on US Eastern dates.
 - Mobile reading uses three panel crops measured on each approved file. The crops are the source pixels, not resized.
 - The provisional SVG wordmark stays for now.
@@ -20,7 +20,7 @@ This series uses the existing Visions React website and Pages CMS. The public pa
 
 ## Release schedule and daily release
 
-- sites/visions/content/fod-release-schedule.json maps each strip number to its release date, RexPrompt recipe ID, title, source path, SHA-256 and git blob SHA. It holds no images. Strips 1–18 (V01 S01–S18) run from 2026-12-01 to 2026-12-18.
+- sites/visions/content/fod-release-schedule.json maps each strip number to its release date, RexPrompt recipe ID, title, source path, SHA-256 and git blob SHA. It holds no images. Strips 1–24 (V01 S01–S24) run from 2026-12-01 to 2026-12-24.
 - On a release day, from sites/visions:
 
       node scripts/release-fod-strip.mjs --source <RexPrompt>/production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s01.png --number 1 --date 2026-12-01
