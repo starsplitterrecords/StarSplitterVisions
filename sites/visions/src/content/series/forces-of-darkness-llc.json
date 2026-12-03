@@ -56,6 +56,18 @@
         "/images/pages/forces-of-darkness-llc/strip-002-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-002-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "Emergency Procedures",
+      "releaseDate": "2026-12-03",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-003.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-003-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-003-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-003-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
