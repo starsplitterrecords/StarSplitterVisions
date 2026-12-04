@@ -68,6 +68,18 @@
         "/images/pages/forces-of-darkness-llc/strip-003-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-003-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "Artificial Intelligence",
+      "releaseDate": "2026-12-04",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-004.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-004-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-004-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-004-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
