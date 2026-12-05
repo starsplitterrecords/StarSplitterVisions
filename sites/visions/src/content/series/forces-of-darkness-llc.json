@@ -80,6 +80,18 @@
         "/images/pages/forces-of-darkness-llc/strip-004-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-004-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "Unintended Empathy",
+      "releaseDate": "2026-12-05",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-005.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-005-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-005-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-005-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
