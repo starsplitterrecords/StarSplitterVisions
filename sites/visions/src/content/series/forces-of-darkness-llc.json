@@ -92,6 +92,18 @@
         "/images/pages/forces-of-darkness-llc/strip-005-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-005-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "Personal Property",
+      "releaseDate": "2026-12-06",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-006.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-006-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-006-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-006-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
