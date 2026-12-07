@@ -7,5 +7,12 @@
       "**": false,
       "main": true
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/series/low-tide-signal",
+      "destination": "/series/low-tide",
+      "permanent": true
+    }
+  ]
 }

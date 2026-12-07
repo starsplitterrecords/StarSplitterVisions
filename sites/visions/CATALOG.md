@@ -28,7 +28,7 @@ Add new type codes deliberately and update the runtime data audit when doing so.
 | --- | --- |
 | `AZR` | Azure Reach |
 | `BYR` | Backyard Rockets |
-| `LTS` | Low Tide Signal |
+| `LT` | Low Tide |
 | `REX` | Rex Fleet |
 | `SDS` | Stardust Station |
 | `SFO` | Sunforge Outlaw |
