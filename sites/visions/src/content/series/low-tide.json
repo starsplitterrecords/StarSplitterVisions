@@ -1,6 +1,6 @@
 {
   "slug": "low-tide",
-  "seriesCode": "LTS",
+  "seriesCode": "LT",
   "title": "Low Tide",
   "tagline": "A quiet coastal signal from a flooded edge of the future.",
   "atmosphere": "Quiet mystery, abandoned infrastructure, and social unease.",
@@ -26,7 +26,7 @@
   "audiencePromise": "",
   "releases": [
     {
-      "catalogId": "LTS-P001-2026-001",
+      "catalogId": "LT-P001-2026-001",
       "publicationType": "P",
       "publicationNumber": 1,
       "catalogSequence": 1,
