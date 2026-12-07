@@ -1,10 +1,10 @@
 {
   "seriesId": "forces-of-darkness-llc",
   "purpose": "Daily release schedule for The Forces of Darkness, LLC. Lists approved RexPrompt sources only; strip images are added to the public site on their release day by scripts/release-fod-strip.mjs and are never preloaded.",
-  "decision": "Publisher decision 2026-11-29: release on Eastern dates from 2026-12-01, one strip per day; one continuous strip number across volumes in reading order (Volume 01, then Volume 02). The schedule runs only through the contiguous run of approved strips in reading order (V01 S01-S18); later strips are added when the gap at V01 S19 is approved, so no number is skipped.",
+  "decision": "Publisher decision 2026-11-29: release on Eastern dates from 2026-12-01, one strip per day; one continuous strip number across volumes in reading order (Volume 01, then Volume 02). The schedule runs only through the contiguous run of approved strips in reading order (V01 S01-S24); later strips are added when the gap at V01 S25 is approved, so no number is skipped.",
   "sourceRepository": "starsplitterrecords/rexprompt",
   "sourceManifest": "production/drafts/manifest.json",
-  "sourceCommit": "75609832dcca86291d92e6dc017306b4ac5de3ec",
+  "sourceCommit": "4c50be93dc343b5982ee3af2aac561fb46b2219c",
   "timeZone": "America/New_York",
   "strips": [
     {
@@ -202,6 +202,72 @@
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s18.png",
       "sha256": "3eb669bf654ae5296d69894bf0449fa2eabf926c8bc232c3f4765b1e96fe072f",
       "gitBlobSha": "2d4a8b1c5c12397ae6c6a70ffb497541c068bbda",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 19,
+      "releaseDate": "2026-12-19",
+      "recipeId": "FOD_V01_S19",
+      "title": "The Ominous Hole",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s19.png",
+      "sha256": "32e00ad46b3db68c6ccf2595921832c8e7c99a2ca433f0ae36375414d411c834",
+      "gitBlobSha": "0fc9d52d1c2f4e767a2cc00b8eb867804097bae6",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 20,
+      "releaseDate": "2026-12-20",
+      "recipeId": "FOD_V01_S20",
+      "title": "Employee Retention",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s20.png",
+      "sha256": "d21cf83438316a2f5534fadee0294a91d399cb272994d038f18536cf0f51b08c",
+      "gitBlobSha": "9a0c7a06c5d2e8011b0c24133ec775c98ed10861",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 21,
+      "releaseDate": "2026-12-21",
+      "recipeId": "FOD_V01_S21",
+      "title": "Dungeon Signage",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s21.png",
+      "sha256": "3c96b260fa27a20e8429a13b2b7a67e15966a64e84868737321e07c2efd6797b",
+      "gitBlobSha": "88ab58de37220ffd9fffcc687b4368b41d31bad8",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 22,
+      "releaseDate": "2026-12-22",
+      "recipeId": "FOD_V01_S22",
+      "title": "The Clerical Error",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s22.png",
+      "sha256": "a5f14e2be570293bea040d8ac7d36bb7684b23e0471c6a568a93deba6df597a3",
+      "gitBlobSha": "735417184b8d883fee5c743c4b28af13d42e515e",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 23,
+      "releaseDate": "2026-12-23",
+      "recipeId": "FOD_V01_S23",
+      "title": "Community Outreach",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s23.png",
+      "sha256": "5b28d68e70993f79a2ed9cbae45a666b792c76b83114858a094f8522ea1f3385",
+      "gitBlobSha": "25208de341d7f7ed9cba42ff295cf8beba098ba0",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "number": 24,
+      "releaseDate": "2026-12-24",
+      "recipeId": "FOD_V01_S24",
+      "title": "A Different Kind of Victory",
+      "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s24.png",
+      "sha256": "8e62c41b5b0755c2c228d3b003b8228d2e85e92066923b07518dc680747196e7",
+      "gitBlobSha": "5d1d05f176e5b168e08b1ebf691304b3f983f3d4",
       "width": 1774,
       "height": 887
     }

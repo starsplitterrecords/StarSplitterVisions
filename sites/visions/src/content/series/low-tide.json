@@ -1,7 +1,7 @@
 {
-  "slug": "low-tide-signal",
-  "seriesCode": "LTS",
-  "title": "Low Tide Signal",
+  "slug": "low-tide",
+  "seriesCode": "LT",
+  "title": "Low Tide",
   "tagline": "A quiet coastal signal from a flooded edge of the future.",
   "atmosphere": "Quiet mystery, abandoned infrastructure, and social unease.",
   "description": "On a flooded coast, abandoned infrastructure and an uneasy community set the stage for a quiet science-fiction mystery. The first story is in development.",
@@ -9,14 +9,14 @@
   "developmentStatus": "In development",
   "worldLabel": "Coastal Sci-Fi Mystery",
   "currentRelease": "Preview",
-  "hero": "/images/covers/low-tide-signal-issue-01-cover.png",
+  "hero": "/images/covers/low-tide-issue-01-cover.png",
   "accent": "#78D7FF",
   "format": "Limited series development",
   "worldPremise": "Water has redrawn the edges of this coastal world. What remains—places, people, and the things they have left behind—forms the mystery at its heart.",
   "homepage": {
     "issue": "In Development",
     "hook": "A flooded coast. Abandoned places. A quiet mystery at the water's edge.",
-    "cover": "/images/covers/low-tide-signal-issue-01-cover.png"
+    "cover": "/images/covers/low-tide-issue-01-cover.png"
   },
   "narrativeForms": [],
   "themes": [],
@@ -26,13 +26,13 @@
   "audiencePromise": "",
   "releases": [
     {
-      "catalogId": "LTS-P001-2026-001",
+      "catalogId": "LT-P001-2026-001",
       "publicationType": "P",
       "publicationNumber": 1,
       "catalogSequence": 1,
       "title": "Issue 01 Preview",
-      "cover": "/images/covers/low-tide-signal-issue-01-cover.png",
-      "description": "The first public visual signal for Low Tide Signal.",
+      "cover": "/images/covers/low-tide-issue-01-cover.png",
+      "description": "The first public visual signal for Low Tide.",
       "releaseType": "Preview",
       "releaseDate": "",
       "externalLink": ""
