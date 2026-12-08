@@ -116,6 +116,18 @@
         "/images/pages/forces-of-darkness-llc/strip-007-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-007-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 8,
+      "title": "Supply Chain",
+      "releaseDate": "2026-12-08",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-008.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-008-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-008-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-008-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
