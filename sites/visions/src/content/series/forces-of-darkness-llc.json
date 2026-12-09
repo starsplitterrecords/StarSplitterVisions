@@ -128,6 +128,18 @@
         "/images/pages/forces-of-darkness-llc/strip-008-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-008-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 9,
+      "title": "Distribution Strategy",
+      "releaseDate": "2026-12-09",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-009.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-009-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-009-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-009-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
