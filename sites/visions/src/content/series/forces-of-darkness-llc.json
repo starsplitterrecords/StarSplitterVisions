@@ -140,6 +140,18 @@
         "/images/pages/forces-of-darkness-llc/strip-009-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-009-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 10,
+      "title": "The Elven Wall",
+      "releaseDate": "2026-12-10",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-010.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-010-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-010-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-010-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
