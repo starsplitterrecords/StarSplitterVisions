@@ -164,6 +164,18 @@
         "/images/pages/forces-of-darkness-llc/strip-011-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-011-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 12,
+      "title": "Family Business",
+      "releaseDate": "2026-12-12",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-012.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-012-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-012-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-012-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
