@@ -176,6 +176,18 @@
         "/images/pages/forces-of-darkness-llc/strip-012-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-012-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 13,
+      "title": "The Believers",
+      "releaseDate": "2026-12-13",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-013.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-013-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-013-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-013-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
