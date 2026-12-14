@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prerender-seo.js",
+    "build": "vite build && node scripts/prerender-seo.js && node scripts/prune-unreferenced-dist.js",
     "check": "eslint . && node scripts/audit-runtime-data.js && node scripts/audit-spa-rewrites.js && node --test scripts/test-fod-release.js scripts/test-fod-release-script.js",
     "audit:data": "node scripts/audit-runtime-data.js",
     "preview": "vite preview"

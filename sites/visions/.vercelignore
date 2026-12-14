@@ -1,0 +1,5 @@
+# Not used by the build or served by the site; keeps them out of each deployment's source upload.
+# public/intake is staging only (vite.config.js already removes it from dist).
+public/intake
+docs
+CATALOG.md
