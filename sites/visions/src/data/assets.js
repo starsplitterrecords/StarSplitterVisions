@@ -13,7 +13,7 @@ export const coverAssets = {
   sunforgeOutlawIssue01: '/images/covers/sunforge-outlaw-issue-01.png',
   lowTideIssue01: '/images/covers/low-tide-issue-01-cover.png',
   signalAtlasIssue01: '/images/covers/signal-atlas-issue-01.png',
-  stardustStationIssue01: '/images/covers/stardust-station-issue-01.png',
+  stardustStationIssue01: '/images/covers/stardust-station-issue-01.jpg',
   hollowCreekIssue01: '/images/covers/hollow-creek-issue-01.png',
   theChoirArrayIssue01: '/images/covers/the-choir-array-issue-01.png',
   supersonicBeingIssue01: '/images/covers/supersonic-being-issue-01.png',
