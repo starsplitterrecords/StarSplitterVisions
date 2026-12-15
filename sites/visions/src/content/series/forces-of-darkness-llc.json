@@ -200,6 +200,18 @@
         "/images/pages/forces-of-darkness-llc/strip-014-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-014-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 15,
+      "title": "Voluntary Service Day",
+      "releaseDate": "2026-12-15",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-015.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-015-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-015-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-015-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
