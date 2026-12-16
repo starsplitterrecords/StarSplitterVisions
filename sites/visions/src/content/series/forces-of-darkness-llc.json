@@ -212,6 +212,18 @@
         "/images/pages/forces-of-darkness-llc/strip-015-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-015-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 16,
+      "title": "Product Recall",
+      "releaseDate": "2026-12-16",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-016.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-016-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-016-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-016-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
