@@ -224,6 +224,18 @@
         "/images/pages/forces-of-darkness-llc/strip-016-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-016-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 17,
+      "title": "Water Damage",
+      "releaseDate": "2026-12-17",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-017.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-017-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-017-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-017-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
