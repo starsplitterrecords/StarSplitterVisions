@@ -13,6 +13,16 @@
       "source": "/series/low-tide-signal",
       "destination": "/series/low-tide",
       "permanent": true
+    },
+    {
+      "source": "/read/azure-reach/:page*",
+      "destination": "/series/azure-reach",
+      "permanent": false
+    },
+    {
+      "source": "/issues/azure-reach/issue-01/:file*",
+      "destination": "/series/azure-reach",
+      "permanent": false
     }
   ]
 }
