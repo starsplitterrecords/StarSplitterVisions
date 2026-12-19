@@ -248,6 +248,18 @@
         "/images/pages/forces-of-darkness-llc/strip-018-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-018-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 19,
+      "title": "The Ominous Hole",
+      "releaseDate": "2026-12-19",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-019.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-019-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-019-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-019-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
