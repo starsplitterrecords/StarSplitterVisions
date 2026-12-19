@@ -106,12 +106,13 @@ test('release copies the master unchanged, writes source-pixel crops, appends on
 })
 
 test('schedule numbers strips continuously in reading order, one per Eastern day from 2026-12-01', () => {
-  assert.equal(schedule.strips.length, 24)
+  assert.equal(schedule.strips.length, 50)
   schedule.strips.forEach((strip, i) => {
     assert.equal(strip.number, i + 1)
     assert.equal(strip.releaseDate, new Date(Date.UTC(2026, 11, 1 + i)).toISOString().slice(0, 10))
-    // Reading order: strip N is Volume 01 strip N; the schedule stops before the unapproved S25.
-    assert.equal(strip.recipeId, 'FOD_V01_S' + String(i + 1).padStart(2, '0'))
+    // Reading order: Volume 01 S01-S25 (strips 1-25), then Volume 02 S01-S25 (strips 26-50).
+    const volume = i < 25 ? '01' : '02'
+    assert.equal(strip.recipeId, 'FOD_V' + volume + '_S' + String((i % 25) + 1).padStart(2, '0'))
     assert.match(strip.sha256, /^[0-9a-f]{64}$/)
     assert.match(strip.gitBlobSha, /^[0-9a-f]{40}$/)
   })
