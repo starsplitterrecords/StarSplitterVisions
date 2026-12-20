@@ -260,6 +260,18 @@
         "/images/pages/forces-of-darkness-llc/strip-019-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-019-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 20,
+      "title": "Employee Retention",
+      "releaseDate": "2026-12-20",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-020.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-020-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-020-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-020-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
