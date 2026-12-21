@@ -272,6 +272,18 @@
         "/images/pages/forces-of-darkness-llc/strip-020-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-020-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 21,
+      "title": "Dungeon Signage",
+      "releaseDate": "2026-12-21",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-021.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-021-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-021-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-021-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
