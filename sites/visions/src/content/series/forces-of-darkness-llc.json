@@ -284,6 +284,18 @@
         "/images/pages/forces-of-darkness-llc/strip-021-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-021-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 22,
+      "title": "The Clerical Error",
+      "releaseDate": "2026-12-22",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-022.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-022-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-022-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-022-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
