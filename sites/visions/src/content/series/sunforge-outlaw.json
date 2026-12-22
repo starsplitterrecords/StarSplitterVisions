@@ -9,14 +9,14 @@
   "developmentStatus": "In development",
   "worldLabel": "Speculative Frontier",
   "currentRelease": "Preview",
-  "hero": "/images/covers/sunforge-outlaw-issue-01.png",
+  "hero": "/images/covers/sunforge-outlaw-issue-01-cover.jpg",
   "accent": "#FF9B3D",
   "format": "Comic development",
   "worldPremise": "A harsh frontier and a life lived on the run. More of the story will be revealed with its first issue.",
   "homepage": {
     "issue": "In Development",
     "hook": "Heat, pursuit, and the choices that make an outlaw.",
-    "cover": "/images/covers/sunforge-outlaw-issue-01.png"
+    "cover": "/images/covers/sunforge-outlaw-issue-01-cover.jpg"
   },
   "narrativeForms": [],
   "themes": [],
@@ -31,7 +31,7 @@
       "publicationNumber": 1,
       "catalogSequence": 1,
       "title": "Issue 01 Preview",
-      "cover": "/images/covers/sunforge-outlaw-issue-01.png",
+      "cover": "/images/covers/sunforge-outlaw-issue-01-cover.jpg",
       "description": "The first public visual signal for Sunforge Outlaw.",
       "releaseType": "Preview",
       "releaseDate": "",
