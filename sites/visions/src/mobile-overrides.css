@@ -80,12 +80,23 @@
   }
 }
 
-/* Comic artwork retains its source proportions. Covers are never cropped into landscape thumbnails. */
+/* Comic covers share one 5:8 frame, so rows line up. Covers of another shape sit
+   centered and whole inside it; they are never cropped. */
 .series-card img,
 .small-rail .mini-card img,
-.panel img,
 .series-index-card img,
 .issue-cover-link img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:5/8;
+  object-fit:contain;
+  object-position:center;
+  max-height:none;
+  background:#03060c;
+}
+
+.panel img {
   display:block;
   width:100%;
   height:auto;
@@ -98,21 +109,56 @@
 .series-cover-lockup img,
 .series-release-cover img {
   height:auto;
-  aspect-ratio:auto;
+  aspect-ratio:5/8;
   object-fit:contain;
   object-position:center;
   max-height:none;
 }
 
-/* Missing-cover placeholders use the portrait cover frame, never a cropped substitute. */
+/* Missing-cover placeholders use the same cover frame, never a cropped substitute. */
 .series-card .image-fallback,
 .small-rail .mini-card .image-fallback,
 .panel .image-fallback,
+.series-index-card .image-fallback,
 .series-cover-lockup .image-fallback,
 .issue-cover-link .image-fallback,
 .series-release-placeholder {
-  aspect-ratio:2/3;
+  aspect-ratio:5/8;
   object-fit:contain;
+}
+
+/* Titles start on one line across a row and the action sits at the foot of each card. */
+.series-index-card {
+  grid-template-rows:auto 1fr;
+}
+.series-index-card-copy {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.series-index-card-copy .series-index-card-meta {
+  max-width:100%;
+}
+.series-index-card-copy .series-index-card-meta span {
+  font-size:.72rem;
+  margin-bottom:.35rem;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.series-index-card-copy h2 a {
+  color:#eff6ff;
+  text-decoration:none;
+}
+.series-index-card-copy h2 a:hover,
+.series-index-card-copy h2 a:focus-visible {
+  text-decoration:underline;
+}
+.series-index-card-copy > .inline-link {
+  margin-top:auto;
+}
+.issue-library-card {
+  align-content:start;
 }
 
 /* Interior pages retain their native page dimensions and remain fully visible. */

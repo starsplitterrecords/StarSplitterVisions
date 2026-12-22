@@ -102,7 +102,7 @@
   display:block;
   width:100%;
   height:auto;
-  aspect-ratio:auto;
+  aspect-ratio:5/8;
   object-fit:contain;
   object-position:center;
   max-height:none;
@@ -110,7 +110,7 @@
 
 .home-story-cover .image-fallback,.home-upcoming-cover .image-fallback {
   width:100%;
-  aspect-ratio:2/3;
+  aspect-ratio:5/8;
   border:0;
 }
 
