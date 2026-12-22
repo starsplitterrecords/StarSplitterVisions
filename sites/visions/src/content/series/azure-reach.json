@@ -9,14 +9,14 @@
   "developmentStatus": "In production",
   "worldLabel": "Workplace Comedy",
   "currentRelease": "Issue 01: Sea Turtle Thursdays — In Production",
-  "hero": null,
+  "hero": "/images/covers/azure-reach-issue-01-cover.jpg",
   "accent": "#3BE7FF",
   "format": "Comic series / issue in production",
   "worldPremise": "Everyone sees the spectacle at Azure Reach. The staff sees the schedules, last-minute fixes, difficult decisions, and teamwork it takes to protect the animals and keep the place running.",
   "homepage": {
     "issue": "Issue 01 — In Production",
     "hook": "On Sea Turtle Thursday, visitors see effortless wonder. The Azure Reach staff sees everything that could go wrong.",
-    "cover": null
+    "cover": "/images/covers/azure-reach-issue-01-cover.jpg"
   },
   "releases": [],
   "dailyPages": [],

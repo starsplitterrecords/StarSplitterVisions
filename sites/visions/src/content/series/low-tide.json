@@ -9,14 +9,14 @@
   "developmentStatus": "In development",
   "worldLabel": "Coastal Sci-Fi Mystery",
   "currentRelease": "Preview",
-  "hero": "/images/covers/low-tide-issue-01-cover.png",
+  "hero": "/images/covers/low-tide-chapter-01-cover.jpg",
   "accent": "#78D7FF",
   "format": "Limited series development",
   "worldPremise": "Water has redrawn the edges of this coastal world. What remains—places, people, and the things they have left behind—forms the mystery at its heart.",
   "homepage": {
     "issue": "In Development",
     "hook": "A flooded coast. Abandoned places. A quiet mystery at the water's edge.",
-    "cover": "/images/covers/low-tide-issue-01-cover.png"
+    "cover": "/images/covers/low-tide-chapter-01-cover.jpg"
   },
   "narrativeForms": [],
   "themes": [],
@@ -30,8 +30,8 @@
       "publicationType": "P",
       "publicationNumber": 1,
       "catalogSequence": 1,
-      "title": "Issue 01 Preview",
-      "cover": "/images/covers/low-tide-issue-01-cover.png",
+      "title": "Chapter 1 Preview",
+      "cover": "/images/covers/low-tide-chapter-01-cover.jpg",
       "description": "The first public visual signal for Low Tide.",
       "releaseType": "Preview",
       "releaseDate": "",

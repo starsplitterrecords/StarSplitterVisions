@@ -1,0 +1,33 @@
+{
+  "slug": "echoes-of-a-forgotten-war",
+  "seriesCode": "EFW",
+  "title": "Echoes of a Forgotten War",
+  "tagline": "Whose account do we believe?",
+  "atmosphere": "A working dig, a paper archive, and an ancient war that two strangers remember differently.",
+  "description": "A dig worker finds the place he has dreamed about since childhood. An archivist finds the route in a suppressed record. Each remembers a different side of the same catastrophe. Both can prove they're right.",
+  "status": "coming-soon",
+  "developmentStatus": "In production",
+  "worldLabel": "Mythic Science Fiction",
+  "currentRelease": "Issue 01: The Weight of Dead Iron — In Production",
+  "hero": "/images/covers/echoes-of-a-forgotten-war-issue-01-cover.jpg",
+  "accent": "#B79CFF",
+  "format": "Comic series / issue in production",
+  "worldPremise": "Theo asks his tired crew for one more pass, and below them is a broken joint he could draw with his eyes closed. Far away, Rae has been drawing something too: a route through a place she has never visited, in an archive where someone has gone to considerable trouble to make it disappear.",
+  "homepage": {
+    "issue": "Issue 01 — In Production",
+    "hook": "A dig worker and an archivist remember the same ancient catastrophe, from different sides.",
+    "cover": "/images/covers/echoes-of-a-forgotten-war-issue-01-cover.jpg"
+  },
+  "narrativeForms": [],
+  "themes": [],
+  "seriesEngine": "",
+  "coreConflict": "",
+  "readerEntry": "",
+  "audiencePromise": "",
+  "releases": [],
+  "dailyPages": [],
+  "extrasTitle": "Recovered Artifacts",
+  "extras": [],
+  "audioTitle": "Signal Audio",
+  "audio": []
+}
