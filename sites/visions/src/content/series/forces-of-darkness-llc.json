@@ -296,6 +296,18 @@
         "/images/pages/forces-of-darkness-llc/strip-022-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-022-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 23,
+      "title": "Community Outreach",
+      "releaseDate": "2026-12-23",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-023.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-023-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-023-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-023-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
