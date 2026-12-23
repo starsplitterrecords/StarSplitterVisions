@@ -8,14 +8,14 @@
   "developmentStatus": "In production",
   "worldLabel": "Political Science Fiction",
   "currentRelease": "Issue 01: Purpose Updated — In Production",
-  "hero": null,
+  "hero": "/images/covers/division-threshold-issue-01-cover.jpg",
   "accent": "#2FA8FF",
   "format": "Comic series / issue in production",
   "worldPremise": "The Stack is a vertical city divided by legal status as much as by height. Four kinds of people share its streets, but not its protections—and one rescue tests the lines that keep them apart.",
   "homepage": {
     "issue": "Issue 01 — In Production",
     "hook": "One unauthorized rescue forces a city to ask who counts as a person—and who gets to decide.",
-    "cover": null
+    "cover": "/images/covers/division-threshold-issue-01-cover.jpg"
   },
   "narrativeForms": [
     "political thriller",

@@ -61,7 +61,9 @@
     { "pageNumber": 19, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-019.jpg" },
     { "pageNumber": 20, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-020.jpg" },
     { "pageNumber": 21, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-021.jpg" },
-    { "pageNumber": 22, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-022.jpg" }
+    { "pageNumber": 22, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-022.jpg" },
+    { "pageNumber": 23, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-023.jpg" },
+    { "pageNumber": 24, "releaseDate": "2026-08-29", "image": "/images/pages/stardust-station/issue-01/page-024.jpg" }
   ],
   "extrasTitle": "Recovered Artifacts",
   "extras": [],

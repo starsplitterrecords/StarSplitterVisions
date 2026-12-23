@@ -13,7 +13,6 @@
   "moreReadingHeading": "More stories to read",
   "moreReadingDescription": "Different crews. Different problems. Complete first issues ready to open.",
   "moreReading": [
-    "azure-reach",
     "stardust-station"
   ],
   "catalogHeading": "Keep exploring",
@@ -30,9 +29,6 @@
       "vikings-2026"
     ],
     [
-      "forces-of-darkness-llc"
-    ],
-    [
       "sunforge-outlaw"
     ],
     [
@@ -47,7 +43,11 @@
     ],
     [
       "division-threshold",
-      "low-tide"
+      "low-tide",
+      "echoes-of-a-forgotten-war"
+    ],
+    [
+      "forces-of-darkness-llc"
     ]
   ]
 }
