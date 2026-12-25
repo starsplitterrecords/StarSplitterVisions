@@ -320,6 +320,18 @@
         "/images/pages/forces-of-darkness-llc/strip-024-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-024-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 25,
+      "title": "The Fourth-Quarter Rally",
+      "releaseDate": "2026-12-25",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-025.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-025-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-025-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-025-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
