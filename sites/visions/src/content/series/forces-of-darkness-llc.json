@@ -332,6 +332,18 @@
         "/images/pages/forces-of-darkness-llc/strip-025-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-025-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 26,
+      "title": "Boarding Music",
+      "releaseDate": "2026-12-26",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-026.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-026-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-026-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-026-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
