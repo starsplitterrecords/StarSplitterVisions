@@ -9,7 +9,7 @@
   "developmentStatus": "Daily comic production",
   "worldLabel": "Dark Fantasy Workplace Comedy",
   "currentRelease": "Daily Strips",
-  "hero": "/images/series/forces-of-darkness-llc/wordmark.svg",
+  "hero": "/images/covers/forces-of-darkness-llc-cover.jpg",
   "accent": "#F2BF55",
   "format": "Daily three-panel strip",
   "worldPremise": "At the Forces of Darkness, LLC., conquest is a business. Kingdoms must be subdued, captives processed, spells audited, and every employee is still required to complete the annual performance review.",
@@ -20,7 +20,7 @@
   "homepage": {
     "issue": "Daily comic",
     "hook": "Village raids, HR complaints, and a dragon manager who says the office is a family.",
-    "cover": "/images/series/forces-of-darkness-llc/wordmark.svg"
+    "cover": "/images/covers/forces-of-darkness-llc-cover.jpg"
   },
   "narrativeForms": [
     "Daily comic",
