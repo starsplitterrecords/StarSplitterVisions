@@ -167,8 +167,8 @@
       "recipeId": "FOD_V01_S15",
       "title": "Voluntary Service Day",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s15.png",
-      "sha256": "d9ef67fbc33e2234fe2fc89c734f8b7756822b5302372874f52781fe5a29a333",
-      "gitBlobSha": "87145103b4f6028062d40c20401f935a69953686",
+      "sha256": "9cbb26af5bee1240f8237df0da2fe762f6c3ca2e9cbd1b24bb0d4be013e7f8f0",
+      "gitBlobSha": "56c24b332671cb6c0dd00adff2c562f7d862c166",
       "width": 1774,
       "height": 887
     },
@@ -299,8 +299,8 @@
       "recipeId": "FOD_V02_S02",
       "title": "Performance Review",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s02.png",
-      "sha256": "398fc8e62bf91b9f8b7d07318f76aadfc45ee6090dbcdc1bc781f0975825a332",
-      "gitBlobSha": "103740c8dc9e2fac58fdcc6bd1804b962e222c15",
+      "sha256": "d99afffe5d49ab4b1c8758d8ea30b0bfe6969d101ad3522cc5628af9d9b04f82",
+      "gitBlobSha": "3478913efc81c1a3ad60c17b613fc49da72e5d6d",
       "width": 1774,
       "height": 887
     },
@@ -321,8 +321,8 @@
       "recipeId": "FOD_V02_S04",
       "title": "The Waiting List",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s04.png",
-      "sha256": "12fd1fa9d56bfbc4979f21594c130383e32309537956a7612bb121dd3397c399",
-      "gitBlobSha": "dbf7d126b88187584f7754daca8b55629742ca51",
+      "sha256": "33802380263f7969c9d1dcc77afd1c92b19c009841d0e005926c1ca9a68f9b31",
+      "gitBlobSha": "7c6a586e589f1bb7349275c00e5b567c2e2eb043",
       "width": 1774,
       "height": 887
     },
