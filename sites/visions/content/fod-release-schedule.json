@@ -13,8 +13,8 @@
       "recipeId": "FOD_V01_S01",
       "title": "The Postmortem",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v01/fod_v01_s01.png",
-      "sha256": "d85de796c5bb21657beb2fe3e702debed7e4b8a252e9167c69559b4c18fbbb79",
-      "gitBlobSha": "e18d77562893a4ce751564ef7fb05126bb17e9ea",
+      "sha256": "9ac8d5c4d36c6b51cb31c5fe2946cdbe7b40d003ef3da503a24f29db105988be",
+      "gitBlobSha": "38665ea2f6fa94c189ffde878b26ebd4b4c4e379",
       "width": 1774,
       "height": 887
     },
@@ -530,8 +530,8 @@
       "recipeId": "FOD_V02_S23",
       "title": "Competitive Analysis",
       "source": "production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s23.png",
-      "sha256": "567e73d6b3c3e844090eee396c0edaff68bd2bb1320ac22d6ef4d74ba9b95879",
-      "gitBlobSha": "0128151a349808d38f1b854a0de3daae449c856a",
+      "sha256": "87644e88a525175c17a6d57490b4b3142fe7025788d436da3f205163dcfdf4d9",
+      "gitBlobSha": "fd5482397c675fd190723c4ab65e67127815bad5",
       "width": 1774,
       "height": 887
     },
