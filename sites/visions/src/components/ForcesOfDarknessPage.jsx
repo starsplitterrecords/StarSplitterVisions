@@ -33,7 +33,7 @@ export default function ForcesOfDarknessPage({ series, onReadIssue }) {
           </div>
           <p className="fod-schedule">Daily comic · Eastern time · {strips.length} released</p>
         </div>
-        <ImageWithFallback className="fod-hero-art" src={series.hero} alt="Forces of Darkness gold eye sigil and wordmark" fallbackText="FORCES OF DARKNESS" />
+        <ImageWithFallback className="fod-hero-art" src="/images/series/forces-of-darkness-llc/wordmark.svg" alt="Forces of Darkness gold eye sigil and wordmark" fallbackText="FORCES OF DARKNESS" />
       </section>
 
       <section className="fod-daily" aria-label="Daily strip">
