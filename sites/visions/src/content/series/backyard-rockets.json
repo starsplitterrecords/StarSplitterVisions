@@ -42,7 +42,7 @@
       "issueNumber": 2,
       "title": "Issues 01–02: Combined Edition",
       "cover": "/images/covers/backyard-rockets-issue-01.jpg",
-      "description": "The revised 48-page opening edition: The Oxidizer Gap and The Copper Lattice in one continuous volume.",
+      "description": "The revised 49-page opening edition: The Oxidizer Gap and The Copper Lattice in one continuous volume.",
       "releaseType": "Combined comic edition",
       "releaseDate": "2026-08-29",
       "externalLink": "/issues/backyard-rockets/issue-02/backyard-rockets-issue-02.pdf"
@@ -55,7 +55,7 @@
       "issueNumber": 1,
       "title": "Issue 01: The Oxidizer Gap",
       "cover": "/images/covers/backyard-rockets-issue-01.jpg",
-      "description": "The revised 22-page first issue, in which Launch-Shop proves one homemade rocket can change who controls the water.",
+      "description": "The revised 23-page first issue, in which Launch-Shop proves one homemade rocket can change who controls the water.",
       "releaseType": "Collected comic issue",
       "releaseDate": "2026-08-21",
       "externalLink": "/issues/backyard-rockets/issue-01/backyard-rockets-issue-01.pdf"
@@ -108,7 +108,8 @@
     { "pageNumber": 44, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-044.jpg" },
     { "pageNumber": 45, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-045.jpg" },
     { "pageNumber": 46, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-046.jpg" },
-    { "pageNumber": 47, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-047.jpg" }
+    { "pageNumber": 47, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-047.jpg" },
+    { "pageNumber": 48, "releaseDate": "2026-08-29", "image": "/images/pages/backyard-rockets/issue-02/page-048.jpg" }
   ],
   "extrasTitle": "Recovered Artifacts",
   "extras": [],
