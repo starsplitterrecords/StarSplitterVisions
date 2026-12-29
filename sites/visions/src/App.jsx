@@ -8,7 +8,7 @@ import SeriesIndex from './components/SeriesIndex'
 import SeriesPage from './components/SeriesPage'
 import ForcesOfDarknessPage from './components/ForcesOfDarknessPage'
 import DailyStripReader from './components/DailyStripReader'
-import { getEasternDateString, getReleasedPages } from './utils/dailyPages'
+import { getEasternDateString, getIssueTitleForPage, getReleasedPages } from './utils/dailyPages'
 import ImageWithFallback from './components/shared/ImageWithFallback'
 import siteContent from './content/site.json'
 import { seriesPages } from './data/seriesPages'
@@ -260,7 +260,7 @@ function App({ initialPath } = {}) {
     }
     return renderShellPage('Series', (
       <Reader
-        title={activeReaderSeries.title + ' — ' + activeReaderSeries.currentRelease}
+        title={activeReaderSeries.title + ' — ' + getIssueTitleForPage(activeReaderSeries, releasedReaderPages[Math.min(currentPage, releasedReaderPages.length - 1)])}
         pages={readerPages}
         currentPage={Math.min(currentPage, readerPages.length - 1)}
         onPageChange={updateReaderPage}

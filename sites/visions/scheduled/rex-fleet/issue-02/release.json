@@ -1,0 +1,41 @@
+{
+  "series": "rex-fleet",
+  "issueNumber": 2,
+  "releaseDate": "2027-02-25",
+  "title": "Issue 02",
+  "description": "Naomi Sol is bringing a ship full of families to Auric when the raiders hit it. Commodore Venn can get the passengers out, but it will cost her the command.",
+  "coverIsPageOne": true,
+  "pages": 24,
+  "cover": "/images/covers/rex-fleet-issue-02.jpg",
+  "pdf": "/issues/rex-fleet/issue-02/rex-fleet-issue-02.pdf",
+  "source": {
+    "book": "rex-fleet::rex-fleet-i02",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "RF_I02_COVER",
+      "RF_I02_EDITOR_OPEN",
+      "RF_I02_CAST",
+      "RF_I02_P01",
+      "RF_I02_P02",
+      "RF_I02_P03",
+      "RF_I02_P04",
+      "RF_I02_P05",
+      "RF_I02_P06",
+      "RF_I02_P07",
+      "RF_I02_P08",
+      "RF_I02_P09",
+      "RF_I02_P10",
+      "RF_I02_P11",
+      "RF_I02_P12",
+      "RF_I02_P13",
+      "RF_I02_P14",
+      "RF_I02_P15",
+      "RF_I02_P16",
+      "RF_I02_P17",
+      "RF_I02_P18",
+      "RF_I02_P19",
+      "RF_I02_EDITOR_ENDMATTER",
+      "RF_I02_EDITOR_CLOSE"
+    ]
+  }
+}

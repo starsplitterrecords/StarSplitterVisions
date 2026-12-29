@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url'
 import { createElement } from 'react'
 import { renderToString } from 'react-dom/server'
 import { createServer } from 'vite'
+import { getIssueTitleForPage } from '../src/utils/dailyPages.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const dist = path.join(root, 'dist')
@@ -133,7 +134,7 @@ for (const item of series) {
       routes.push({
         pathname: readerPath,
         title: item.title + ' — Page ' + String(pageNumber).padStart(3, '0') + ' | Star Splitter Visions',
-        description: trimmed(item.title + ', ' + item.currentRelease + ', page ' + pageNumber + '. ' + description),
+        description: trimmed(item.title + ', ' + getIssueTitleForPage(item, page) + ', page ' + pageNumber + '. ' + description),
         image: page.image,
         indexable: pageNumber === pages[0].pageNumber,
         schema: {

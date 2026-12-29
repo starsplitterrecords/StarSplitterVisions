@@ -1,0 +1,56 @@
+{
+  "series": "division-threshold",
+  "issueNumber": 1,
+  "releaseDate": "2027-01-26",
+  "title": "Issue 01: Purpose Updated",
+  "description": "When an overpass starts to fail above a crowded station, Ostra-9 goes over a locked gate to hold it up. The people underneath get out. By nightfall the city wants to talk about the gate.",
+  "cover": "/images/covers/division-threshold-issue-01-cover.jpg",
+  "firstOfSeries": true,
+  "seriesChanges": {
+    "status": "active",
+    "developmentStatus": "Publishing",
+    "format": "Comic series / collected issues",
+    "homepage": {
+      "issue": "Issue 01",
+      "hook": "One unauthorized rescue forces a city to ask who counts as a person—and who gets to decide.",
+      "cover": "/images/covers/division-threshold-issue-01-cover.jpg"
+    }
+  },
+  "pages": 28,
+  "pdf": "/issues/division-threshold/issue-01/division-threshold-issue-01-purpose-updated.pdf",
+  "source": {
+    "book": "division-threshold::division-threshold-s1-e01",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "DT_E001_COVER",
+      "DT_E001_PROLOGUE_01",
+      "DT_E001_PROLOGUE_02",
+      "DT_E001_PROLOGUE_03",
+      "DT_E001_PROLOGUE_04",
+      "DT_E001_INTRO",
+      "DT_E001_P01",
+      "DT_E001_P02",
+      "DT_E001_P03",
+      "DT_E001_P04",
+      "DT_E001_P05",
+      "DT_E001_P06",
+      "DT_E001_P11",
+      "DT_E001_P07",
+      "DT_E001_P12",
+      "DT_E001_P08",
+      "DT_E001_P09",
+      "DT_E001_P10",
+      "DT_E001_P13",
+      "DT_E001_P14",
+      "DT_E001_P15",
+      "DT_E001_P16",
+      "DT_E001_P17",
+      "DT_E001_P18",
+      "DT_E001_P20",
+      "DT_E001_P21",
+      "DT_E001_P19",
+      "DT_E001_P22",
+      "DT_E001_TEASER"
+    ]
+  }
+}

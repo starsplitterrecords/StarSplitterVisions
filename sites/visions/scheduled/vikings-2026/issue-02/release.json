@@ -1,0 +1,41 @@
+{
+  "series": "vikings-2026",
+  "issueNumber": 2,
+  "releaseDate": "2027-02-16",
+  "title": "Issue 02: Landfall Bushwick",
+  "description": "The Vikings have an address, a key and five flights of stairs. Carrie has to explain the fire escape, the radiator and why nobody should be trapping pigeons.",
+  "coverIsPageOne": true,
+  "pages": 24,
+  "cover": "/images/covers/vikings-2026-issue-02.jpg",
+  "pdf": "/issues/vikings-2026/issue-02/vikings-2026-issue-02.pdf",
+  "source": {
+    "book": "vikings-2026::vikings-2026-s1-e02",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "VIK_S1E02_P01",
+      "VIK_S1E02_P02",
+      "VIK_S1E02_P03",
+      "VIK_S1E02_P04",
+      "VIK_S1E02_P05",
+      "VIK_S1E02_P06",
+      "VIK_S1E02_P07",
+      "VIK_S1E02_P08",
+      "VIK_S1E02_P09",
+      "VIK_S1E02_P10",
+      "VIK_S1E02_P11",
+      "VIK_S1E02_P12",
+      "VIK_S1E02_P13",
+      "VIK_S1E02_P14",
+      "VIK_S1E02_P15",
+      "VIK_S1E02_P16",
+      "VIK_S1E02_P17",
+      "VIK_S1E02_P18",
+      "VIK_S1E02_P19",
+      "VIK_S1E02_P20",
+      "VIK_S1E02_P21",
+      "VIK_S1E02_P22",
+      "VIK_S1E02_CR02",
+      "VIK_S1E02_P23"
+    ]
+  }
+}

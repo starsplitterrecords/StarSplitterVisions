@@ -1,0 +1,179 @@
+{
+  "issues": [
+    {
+      "series": "division-threshold",
+      "issueNumber": 1,
+      "releaseDate": "2027-01-26",
+      "book": "division-threshold::division-threshold-s1-e01",
+      "title": "Issue 01: Purpose Updated",
+      "description": "When an overpass starts to fail above a crowded station, Ostra-9 goes over a locked gate to hold it up. The people underneath get out. By nightfall the city wants to talk about the gate.",
+      "fileTitle": "purpose-updated",
+      "cover": "/images/covers/division-threshold-issue-01-cover.jpg",
+      "firstOfSeries": true,
+      "seriesChanges": {
+        "status": "active",
+        "developmentStatus": "Publishing",
+        "format": "Comic series / collected issues",
+        "homepage": {
+          "issue": "Issue 01",
+          "hook": "One unauthorized rescue forces a city to ask who counts as a person—and who gets to decide.",
+          "cover": "/images/covers/division-threshold-issue-01-cover.jpg"
+        }
+      }
+    },
+    {
+      "series": "backyard-rockets",
+      "issueNumber": 1,
+      "releaseDate": "2027-02-02",
+      "book": "backyard-rockets::backyard-rockets-s1-e01",
+      "title": "Issue 01: The Oxidizer Gap",
+      "description": "The revised 23-page first issue, in which Launch-Shop proves one homemade rocket can change who controls the water.",
+      "updates": {
+        "from": 1,
+        "count": 21
+      },
+      "combinedEditions": [
+        {
+          "catalogId": "BYR-E002-2026-002",
+          "description": "The revised 49-page opening edition: The Oxidizer Gap and The Copper Lattice in one continuous volume."
+        }
+      ],
+      "seriesChanges": {
+        "currentRelease": "Issues 01–02: Combined Edition"
+      }
+    },
+    {
+      "series": "azure-reach",
+      "issueNumber": 1,
+      "releaseDate": "2027-02-04",
+      "book": "azure-reach::azure-reach-s1",
+      "title": "Issue 01: Sea Turtle Thursdays",
+      "description": "Everyone at Sea Turtle Thursdays wants to get closer to the glass. The staff has to make standing back feel like the best spot in the room.",
+      "fileTitle": "sea-turtle-thursdays",
+      "cover": "/images/covers/azure-reach-issue-01-cover.jpg",
+      "firstOfSeries": true,
+      "seriesChanges": {
+        "status": "active",
+        "developmentStatus": "Publishing",
+        "format": "Comic series / collected issues",
+        "homepage": {
+          "issue": "Issue 01",
+          "hook": "On Sea Turtle Thursday, visitors see effortless wonder. The Azure Reach staff sees everything that could go wrong.",
+          "cover": "/images/covers/azure-reach-issue-01-cover.jpg"
+        }
+      }
+    },
+    {
+      "series": "vikings-2026",
+      "issueNumber": 2,
+      "releaseDate": "2027-02-16",
+      "book": "vikings-2026::vikings-2026-s1-e02",
+      "title": "Issue 02: Landfall Bushwick",
+      "description": "The Vikings have an address, a key and five flights of stairs. Carrie has to explain the fire escape, the radiator and why nobody should be trapping pigeons.",
+      "coverIsPageOne": true
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 2,
+      "releaseDate": "2027-02-23",
+      "book": "division-threshold::division-threshold-s1-e02",
+      "title": "Issue 02: Attribution",
+      "description": "Somebody sends Ostra and Nico a place and a time, and nobody can tell them what's supposed to happen there. By opening, three levels are full of people buying breakfast.",
+      "fileTitle": "attribution"
+    },
+    {
+      "series": "rex-fleet",
+      "issueNumber": 2,
+      "releaseDate": "2027-02-25",
+      "book": "rex-fleet::rex-fleet-i02",
+      "title": "Issue 02",
+      "description": "Naomi Sol is bringing a ship full of families to Auric when the raiders hit it. Commodore Venn can get the passengers out, but it will cost her the command.",
+      "coverIsPageOne": true
+    },
+    {
+      "series": "backyard-rockets",
+      "issueNumber": 2,
+      "releaseDate": "2027-03-02",
+      "book": "backyard-rockets::backyard-rockets-s1-e02",
+      "title": "Issue 02: The Copper Lattice",
+      "description": "The relay that saved Esperanza brings in a pile of requests before breakfast. Launch-Shop needs a network now, and every town on it has a reason to go first.",
+      "updates": {
+        "from": 23,
+        "count": 26,
+        "newCover": true
+      }
+    },
+    {
+      "series": "stardust-station",
+      "issueNumber": 3,
+      "releaseDate": "2027-03-09",
+      "book": "stardust-station::stardust-station-e03",
+      "title": "Issue 03",
+      "description": "Ten minutes, nine people and three jobs that need a name next to them. Everybody in the room is happy to help, as long as somebody else does it."
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 3,
+      "releaseDate": "2027-03-23",
+      "book": "division-threshold::division-threshold-s1-e03",
+      "title": "Issue 03: Containment Protocol",
+      "description": "John Mercer rebuilt parts of himself because he needed them, and the city never minded. Now it wants to know exactly how hard his knee can push.",
+      "fileTitle": "containment-protocol"
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 4,
+      "releaseDate": "2027-04-27",
+      "book": "division-threshold::division-threshold-s1-e04",
+      "title": "Issue 04: Load Bearing",
+      "description": "A transit deck is sagging under a full crowd. Ostra can hold more than John can, and John can go places Ostra can't. It's going to take both of them.",
+      "fileTitle": "load-bearing"
+    },
+    {
+      "series": "low-tide",
+      "issueNumber": 2,
+      "releaseDate": "2027-05-20",
+      "book": "low-tide::low-tide-c02",
+      "title": "Chapter 02: The Dead Mall",
+      "description": "Six friends finally get inside the unfinished district out past the seawall and find a mall, half of it under water. The tide is still moving, and somebody else has been here first.",
+      "fileTitle": "the-dead-mall",
+      "cover": "/images/covers/low-tide-chapter-02-cover.jpg"
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 5,
+      "releaseDate": "2027-05-25",
+      "book": "division-threshold::division-threshold-s1-e05",
+      "title": "Issue 05: Terms",
+      "description": "The city is ready to put it in writing that Ostra is a person. Kellen has always believed in getting things in writing. Both of them are about to read the rest of the page.",
+      "fileTitle": "terms"
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 6,
+      "releaseDate": "2027-06-22",
+      "book": "division-threshold::division-threshold-s1-e06",
+      "title": "Issue 06: Black Budget",
+      "description": "Ostra was grown for hazard zones and Axiom was built to sort paperwork. When both of them started making their own calls, somebody in a very respectable research building wrote every one down.",
+      "fileTitle": "black-budget"
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 7,
+      "releaseDate": "2027-07-27",
+      "book": "division-threshold::division-threshold-s1-e07",
+      "title": "Issue 07: Splits",
+      "description": "John can't get to his daughter's school, and Nico is wiring routes for the neighbors. Kellen is about to admit what she did, and nobody agrees on what to do about it.",
+      "fileTitle": "splits"
+    },
+    {
+      "series": "division-threshold",
+      "issueNumber": 8,
+      "releaseDate": "2027-08-24",
+      "book": "division-threshold::division-threshold-s1-e08",
+      "title": "Issue 08: Pressure Line",
+      "description": "It took Ostra months to find out who wanted her to cross that barrier. Now the city is taking the bad rules out one at a time and finding out what was resting on them.",
+      "fileTitle": "pressure-line"
+    }
+  ]
+}

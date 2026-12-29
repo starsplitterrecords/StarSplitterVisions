@@ -1,0 +1,52 @@
+{
+  "series": "azure-reach",
+  "issueNumber": 1,
+  "releaseDate": "2027-02-04",
+  "title": "Issue 01: Sea Turtle Thursdays",
+  "description": "Everyone at Sea Turtle Thursdays wants to get closer to the glass. The staff has to make standing back feel like the best spot in the room.",
+  "cover": "/images/covers/azure-reach-issue-01-cover.jpg",
+  "firstOfSeries": true,
+  "seriesChanges": {
+    "status": "active",
+    "developmentStatus": "Publishing",
+    "format": "Comic series / collected issues",
+    "homepage": {
+      "issue": "Issue 01",
+      "hook": "On Sea Turtle Thursday, visitors see effortless wonder. The Azure Reach staff sees everything that could go wrong.",
+      "cover": "/images/covers/azure-reach-issue-01-cover.jpg"
+    }
+  },
+  "pages": 24,
+  "pdf": "/issues/azure-reach/issue-01/azure-reach-issue-01-sea-turtle-thursdays.pdf",
+  "source": {
+    "book": "azure-reach::azure-reach-s1",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "AZR_S1E01_COVER",
+      "AZR_S1E01_EDITOR_INTRO",
+      "AZR_S1E01_P01",
+      "AZR_S1E01_P02",
+      "AZR_S1E01_P03",
+      "AZR_S1E01_P04",
+      "AZR_S1E01_P05",
+      "AZR_S1E01_P06",
+      "AZR_S1E01_P07",
+      "AZR_S1E01_P08",
+      "AZR_S1E01_P09",
+      "AZR_S1E01_P10",
+      "AZR_S1E01_P11",
+      "AZR_S1E01_P12",
+      "AZR_S1E01_P13",
+      "AZR_S1E01_P14",
+      "AZR_S1E01_P15",
+      "AZR_S1E01_P16",
+      "AZR_S1E01_P17",
+      "AZR_S1E01_P18",
+      "AZR_S1E01_P19",
+      "AZR_S1E01_P20",
+      "AZR_S1E01_P21",
+      "AZR_S1E01_P22",
+      "AZR_S1E01_EDITOR_TEASER"
+    ]
+  }
+}

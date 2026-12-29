@@ -4,7 +4,7 @@ import ExtrasRail from './media/ExtrasRail'
 import AudioRail from './media/AudioRail'
 import IssueLibrary from './IssueLibrary'
 import { seriesPages } from '../data/seriesPages'
-import { getEasternDateString, getLatestReleasedPage, getReleasedItems, getReleasedPages } from '../utils/dailyPages'
+import { getCurrentIssue, getEasternDateString, getLatestReleasedPage, getReleasedItems, getReleasedPages } from '../utils/dailyPages'
 
 function EditorialSection({ title, children }) {
   if (!children) return null
@@ -112,7 +112,7 @@ export default function SeriesPage({ slug, onReadIssue }) {
   }
 
   const currentPageData = availablePages.find((page) => page.pageNumber === currentPreviewPage)
-  const firstRelease = seriesReleases.find((release) => release.cover)
+  const currentIssue = getCurrentIssue(series, seriesReleases)
   const totalPages = series.dailyPages.length
   const releasedPageCount = availablePages.length
   const nextUnreleasedPage = series.dailyPages.find((page) => page.releaseDate > todayString)
@@ -171,13 +171,13 @@ export default function SeriesPage({ slug, onReadIssue }) {
 
       <section className="series-launch-strip hud-frame">
         <div className="series-cover-lockup">
-          <ImageWithFallback src={firstRelease?.cover || series.hero} alt={`${series.title} ${series.currentRelease} cover`} fallbackText="ISSUE COVER" />
+          <ImageWithFallback src={currentIssue?.cover || series.hero} alt={`${series.title} ${series.currentRelease} cover`} fallbackText="ISSUE COVER" />
         </div>
 
         <div className="series-launch-copy">
           <p className="eyebrow">CURRENT ISSUE //</p>
           <h2>{series.currentRelease}</h2>
-          <p>{firstRelease?.description || series.description}</p>
+          <p>{currentIssue?.description || series.description}</p>
         </div>
 
         <div className="series-launch-actions">

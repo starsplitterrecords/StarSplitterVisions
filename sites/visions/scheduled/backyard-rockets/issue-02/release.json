@@ -1,0 +1,48 @@
+{
+  "series": "backyard-rockets",
+  "issueNumber": 2,
+  "releaseDate": "2027-03-02",
+  "title": "Issue 02: The Copper Lattice",
+  "description": "The relay that saved Esperanza brings in a pile of requests before breakfast. Launch-Shop needs a network now, and every town on it has a reason to go first.",
+  "updates": {
+    "from": 23,
+    "count": 26,
+    "newCover": true
+  },
+  "pages": 26,
+  "cover": "/images/covers/backyard-rockets-issue-02.jpg",
+  "pdf": "/issues/backyard-rockets/issue-02/backyard-rockets-issue-02.pdf",
+  "source": {
+    "book": "backyard-rockets::backyard-rockets-s1-e02",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "BR_S1E02_COVER",
+      "BR_S1E02_EDITOR_OPEN",
+      "BR_S1E02_R2_P01",
+      "BR_S1E02_R2_P02",
+      "BR_S1E02_R2_P03",
+      "BR_S1E02_R2_P04",
+      "BR_S1E02_R2_P05",
+      "BR_S1E02_R2_P06",
+      "BR_S1E02_R2_P07",
+      "BR_S1E02_R2_P08",
+      "BR_S1E02_R2_P09",
+      "BR_S1E02_R2_P10",
+      "BR_S1E02_R2_P11",
+      "BR_S1E02_R2_P12",
+      "BR_S1E02_R2_P13",
+      "BR_S1E02_R2_P14",
+      "BR_S1E02_R2_P15",
+      "BR_S1E02_R2_P16",
+      "BR_S1E02_R2_P17",
+      "BR_S1E02_R2_P18",
+      "BR_S1E02_R2_P19",
+      "BR_S1E02_R2_P20",
+      "BR_S1E02_R2_P21",
+      "BR_S1E02_R2_P22",
+      "BR_S1E02_R2_P23",
+      "BR_S1E02_R2_P24",
+      "BR_S1E02_EDITOR_CLOSE"
+    ]
+  }
+}

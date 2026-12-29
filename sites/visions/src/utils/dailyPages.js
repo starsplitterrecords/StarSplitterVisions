@@ -31,3 +31,15 @@ export function getLatestReleasedPage(pages = [], todayString = getEasternDateSt
   const releasedPages = getReleasedPages(pages, todayString)
   return releasedPages[releasedPages.length - 1] || null
 }
+
+// A series reader runs through every released issue. A page's image folder (issue-02) says which one it belongs to.
+export function getIssueTitleForPage(series, page) {
+  const issueNumber = Number(page?.image?.match(/\/issue-(\d+)\//)?.[1])
+  const release = (series?.releases || []).find((item) => item.publicationType === 'E' && item.issueNumber === issueNumber)
+  return release?.title || series?.currentRelease || ''
+}
+
+export function getCurrentIssue(series, releases = []) {
+  const withCovers = releases.filter((item) => item.cover)
+  return withCovers.find((item) => item.title === series?.currentRelease) || withCovers[0]
+}

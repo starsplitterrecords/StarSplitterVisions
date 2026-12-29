@@ -1,0 +1,41 @@
+{
+  "series": "stardust-station",
+  "issueNumber": 3,
+  "releaseDate": "2027-03-09",
+  "title": "Issue 03",
+  "description": "Ten minutes, nine people and three jobs that need a name next to them. Everybody in the room is happy to help, as long as somebody else does it.",
+  "pages": 24,
+  "cover": "/images/covers/stardust-station-issue-03.jpg",
+  "pdf": "/issues/stardust-station/issue-03/stardust-station-issue-03.pdf",
+  "source": {
+    "book": "stardust-station::stardust-station-e03",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "SDS_S1E03_COVER",
+      "SDS_S1E03_EDITOR",
+      "SDS_S1E03_P01",
+      "SDS_S1E03_P02",
+      "SDS_S1E03_P03",
+      "SDS_S1E03_P04",
+      "SDS_S1E03_P05",
+      "SDS_S1E03_P06",
+      "SDS_S1E03_P07",
+      "SDS_S1E03_P08",
+      "SDS_S1E03_P09",
+      "SDS_S1E03_P10",
+      "SDS_S1E03_P11",
+      "SDS_S1E03_P12",
+      "SDS_S1E03_P13",
+      "SDS_S1E03_P14",
+      "SDS_S1E03_P15",
+      "SDS_S1E03_P16",
+      "SDS_S1E03_P17",
+      "SDS_S1E03_P18",
+      "SDS_S1E03_P19",
+      "SDS_S1E03_P20",
+      "SDS_S1E03_P21",
+      "SDS_S1E03_P22",
+      "SDS_S1E03_TEASER"
+    ]
+  }
+}

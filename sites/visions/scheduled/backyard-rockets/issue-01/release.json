@@ -1,0 +1,52 @@
+{
+  "series": "backyard-rockets",
+  "issueNumber": 1,
+  "releaseDate": "2027-02-02",
+  "title": "Issue 01: The Oxidizer Gap",
+  "description": "The revised 23-page first issue, in which Launch-Shop proves one homemade rocket can change who controls the water.",
+  "updates": {
+    "from": 1,
+    "count": 21
+  },
+  "combinedEditions": [
+    {
+      "catalogId": "BYR-E002-2026-002",
+      "description": "The revised 49-page opening edition: The Oxidizer Gap and The Copper Lattice in one continuous volume."
+    }
+  ],
+  "seriesChanges": {
+    "currentRelease": "Issues 01–02: Combined Edition"
+  },
+  "pages": 22,
+  "cover": "/images/covers/backyard-rockets-issue-01.jpg",
+  "pdf": "/issues/backyard-rockets/issue-01/backyard-rockets-issue-01.pdf",
+  "source": {
+    "book": "backyard-rockets::backyard-rockets-s1-e01",
+    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "units": [
+      "BR_S1E01_COVER",
+      "BR_S1E01_EDITOR_OPEN",
+      "BR_S1E01_R2_P01",
+      "BR_S1E01_R2_P02",
+      "BR_S1E01_R2_P03",
+      "BR_S1E01_R2_P04",
+      "BR_S1E01_R2_P05",
+      "BR_S1E01_R2_P06",
+      "BR_S1E01_R2_P07",
+      "BR_S1E01_R2_P08",
+      "BR_S1E01_R2_P09",
+      "BR_S1E01_R2_P10",
+      "BR_S1E01_R2_P11",
+      "BR_S1E01_R2_P15",
+      "BR_S1E01_R2_P17",
+      "BR_S1E01_R2_P14",
+      "BR_S1E01_R2_P12",
+      "BR_S1E01_R2_P16",
+      "BR_S1E01_R2_P13",
+      "BR_S1E01_R2_P18",
+      "BR_S1E01_R2_P19",
+      "BR_S1E01_R2_P20",
+      "BR_S1E01_EDITOR_CLOSE"
+    ]
+  }
+}
