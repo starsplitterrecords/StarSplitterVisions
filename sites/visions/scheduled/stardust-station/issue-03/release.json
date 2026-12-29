@@ -9,7 +9,7 @@
   "pdf": "/issues/stardust-station/issue-03/stardust-station-issue-03.pdf",
   "source": {
     "book": "stardust-station::stardust-station-e03",
-    "commit": "b599f74c9d0e2235661df75111c43b1c95f78bba",
+    "commit": "b66ef64cd0e7502e8ed9fbded772b59b74fe802d",
     "units": [
       "SDS_S1E03_COVER",
       "SDS_S1E03_EDITOR",

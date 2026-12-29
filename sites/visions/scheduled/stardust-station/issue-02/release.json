@@ -1,0 +1,41 @@
+{
+  "series": "stardust-station",
+  "issueNumber": 2,
+  "releaseDate": "2027-02-09",
+  "title": "Issue 02",
+  "description": "Everyone went to Kreeb's for dinner except Glorp, who stayed late cleaning the break room. Now the microwave is taped off, the chairs have moved, and Jax still hasn't had lunch.",
+  "pages": 24,
+  "cover": "/images/covers/stardust-station-issue-02.jpg",
+  "pdf": "/issues/stardust-station/issue-02/stardust-station-issue-02.pdf",
+  "source": {
+    "book": "stardust-station::stardust-station-e02",
+    "commit": "b66ef64cd0e7502e8ed9fbded772b59b74fe802d",
+    "units": [
+      "SDS_S1E02_COVER",
+      "SDS_S1E02_EDITOR",
+      "SDS_S1E02_P01",
+      "SDS_S1E02_P02",
+      "SDS_S1E02_P03",
+      "SDS_S1E02_P04",
+      "SDS_S1E02_P05",
+      "SDS_S1E02_P06",
+      "SDS_S1E02_P07",
+      "SDS_S1E02_P08",
+      "SDS_S1E02_P09",
+      "SDS_S1E02_P10",
+      "SDS_S1E02_P11",
+      "SDS_S1E02_P12",
+      "SDS_S1E02_P13",
+      "SDS_S1E02_P14",
+      "SDS_S1E02_P15",
+      "SDS_S1E02_P16",
+      "SDS_S1E02_P17",
+      "SDS_S1E02_P18",
+      "SDS_S1E02_P19",
+      "SDS_S1E02_P20",
+      "SDS_S1E02_P21",
+      "SDS_S1E02_P22",
+      "SDS_S1E02_TEASER"
+    ]
+  }
+}
