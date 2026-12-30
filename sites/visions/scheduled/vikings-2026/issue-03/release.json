@@ -1,0 +1,37 @@
+{
+  "series": "vikings-2026",
+  "issueNumber": 3,
+  "releaseDate": "2027-03-16",
+  "title": "Issue 03: Territory",
+  "description": "The room is warm and nobody can tell the Vikings why, so they want a fire of their own before winter. It's April. Gunnar still can't find north, and the best place to look is the roof.",
+  "coverIsPageOne": true,
+  "pages": 20,
+  "cover": "/images/covers/vikings-2026-issue-03.jpg",
+  "pdf": "/issues/vikings-2026/issue-03/vikings-2026-issue-03.pdf",
+  "source": {
+    "book": "vikings-2026::vikings-2026-s1-e03",
+    "commit": "531af35fdc2caefced8d18824fedf74e81094642",
+    "units": [
+      "VIK_S1E03_P01",
+      "VIK_S1E03_P02",
+      "VIK_S1E03_P03",
+      "VIK_S1E03_P04",
+      "VIK_S1E03_P05",
+      "VIK_S1E03_P06",
+      "VIK_S1E03_P07",
+      "VIK_S1E03_P08",
+      "VIK_S1E03_P09",
+      "VIK_S1E03_P10",
+      "VIK_S1E03_P11",
+      "VIK_S1E03_P12",
+      "VIK_S1E03_P13",
+      "VIK_S1E03_P15",
+      "VIK_S1E03_P16",
+      "VIK_S1E03_P17",
+      "VIK_S1E03_P18",
+      "VIK_S1E03_P19",
+      "VIK_S1E03_P20",
+      "VIK_S1E03_P21"
+    ]
+  }
+}

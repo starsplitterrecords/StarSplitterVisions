@@ -128,6 +128,15 @@
       "description": "Ten minutes, nine people and three jobs that need a name next to them. Everybody in the room is happy to help, as long as somebody else does it."
     },
     {
+      "series": "vikings-2026",
+      "issueNumber": 3,
+      "releaseDate": "2027-03-16",
+      "book": "vikings-2026::vikings-2026-s1-e03",
+      "title": "Issue 03: Territory",
+      "description": "The room is warm and nobody can tell the Vikings why, so they want a fire of their own before winter. It's April. Gunnar still can't find north, and the best place to look is the roof.",
+      "coverIsPageOne": true
+    },
+    {
       "series": "division-threshold",
       "issueNumber": 3,
       "releaseDate": "2027-03-23",
@@ -135,6 +144,27 @@
       "title": "Issue 03: Containment Protocol",
       "description": "John Mercer rebuilt parts of himself because he needed them, and the city never minded. Now it wants to know exactly how hard his knee can push.",
       "fileTitle": "containment-protocol"
+    },
+    {
+      "series": "low-tide",
+      "issueNumber": 1,
+      "releaseDate": "2027-04-15",
+      "book": "low-tide::low-tide-c01",
+      "title": "Chapter 01: The Flats",
+      "description": "Harbor Phase works. The gates close, the trains reroute and everybody still gets dinner. Then a very low tide opens a way out past the seawall, and six friends pull on their boots.",
+      "fileTitle": "the-flats",
+      "cover": "/images/covers/low-tide-chapter-01-cover.jpg",
+      "firstOfSeries": true,
+      "seriesChanges": {
+        "status": "active",
+        "developmentStatus": "Publishing",
+        "format": "Comic series / collected issues",
+        "homepage": {
+          "issue": "Chapter 01",
+          "hook": "Six friends walk out across the flats at low tide and find a city nobody finished.",
+          "cover": "/images/covers/low-tide-chapter-01-cover.jpg"
+        }
+      }
     },
     {
       "series": "vikings-2026",

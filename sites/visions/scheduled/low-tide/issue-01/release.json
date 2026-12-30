@@ -1,0 +1,54 @@
+{
+  "series": "low-tide",
+  "issueNumber": 1,
+  "releaseDate": "2027-04-15",
+  "title": "Chapter 01: The Flats",
+  "description": "Harbor Phase works. The gates close, the trains reroute and everybody still gets dinner. Then a very low tide opens a way out past the seawall, and six friends pull on their boots.",
+  "cover": "/images/covers/low-tide-chapter-01-cover.jpg",
+  "firstOfSeries": true,
+  "seriesChanges": {
+    "status": "active",
+    "developmentStatus": "Publishing",
+    "format": "Comic series / collected issues",
+    "homepage": {
+      "issue": "Chapter 01",
+      "hook": "Six friends walk out across the flats at low tide and find a city nobody finished.",
+      "cover": "/images/covers/low-tide-chapter-01-cover.jpg"
+    }
+  },
+  "pages": 26,
+  "pdf": "/issues/low-tide/issue-01/low-tide-issue-01-the-flats.pdf",
+  "source": {
+    "book": "low-tide::low-tide-c01",
+    "commit": "531af35fdc2caefced8d18824fedf74e81094642",
+    "units": [
+      "LT_C01_COVER",
+      "LT_C01_EDITOR_OPEN",
+      "LT_C01_P01",
+      "LT_C01_P02",
+      "LT_C01_P03",
+      "LT_C01_P04",
+      "LT_C01_P05",
+      "LT_C01_P06",
+      "LT_C01_P07",
+      "LT_C01_P08",
+      "LT_C01_P09",
+      "LT_C01_P10",
+      "LT_C01_P11",
+      "LT_C01_P12",
+      "LT_C01_P13",
+      "LT_C01_P14",
+      "LT_C01_P15",
+      "LT_C01_P16",
+      "LT_C01_P17",
+      "LT_C01_P18",
+      "LT_C01_P19",
+      "LT_C01_P20",
+      "LT_C01_P21",
+      "LT_C01_P22",
+      "LT_C01_P23",
+      "LT_C01_P24",
+      "LT_C01_EDITOR_NEXT"
+    ]
+  }
+}
