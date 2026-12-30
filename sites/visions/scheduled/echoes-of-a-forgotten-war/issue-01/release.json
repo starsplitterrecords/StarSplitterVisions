@@ -1,0 +1,51 @@
+{
+  "series": "echoes-of-a-forgotten-war",
+  "issueNumber": 1,
+  "releaseDate": "2027-08-05",
+  "title": "Issue 01: The Weight of Dead Iron",
+  "description": "Theo's crew makes one more pass and breaks through to something he has been drawing for years. Far away, Rae keeps finding the same place in an archive, in records somebody tried to erase.",
+  "cover": "/images/covers/echoes-of-a-forgotten-war-issue-01-cover.jpg",
+  "firstOfSeries": true,
+  "seriesChanges": {
+    "status": "active",
+    "developmentStatus": "Publishing",
+    "format": "Comic series / collected issues",
+    "homepage": {
+      "issue": "Issue 01",
+      "hook": "A dig worker and an archivist remember the same ancient catastrophe, from different sides.",
+      "cover": "/images/covers/echoes-of-a-forgotten-war-issue-01-cover.jpg"
+    }
+  },
+  "pages": 23,
+  "pdf": "/issues/echoes-of-a-forgotten-war/issue-01/echoes-of-a-forgotten-war-issue-01-the-weight-of-dead-iron.pdf",
+  "source": {
+    "book": "echoes-forgotten-war::echoes-forgotten-war-s1-e01",
+    "commit": "a78b90efcc36467f336b37960707e1292f4c63c2",
+    "units": [
+      "EFW_S1E01_COVER",
+      "EFW_S1E01_EDITOR_OPEN",
+      "EFW_S1E01_S01",
+      "EFW_S1E01_S02",
+      "EFW_S1E01_S03",
+      "EFW_S1E01_S04",
+      "EFW_S1E01_S05",
+      "EFW_S1E01_S06",
+      "EFW_S1E01_S07",
+      "EFW_S1E01_S08",
+      "EFW_S1E01_S09",
+      "EFW_S1E01_S10",
+      "EFW_S1E01_S11",
+      "EFW_S1E01_S12",
+      "EFW_S1E01_S13",
+      "EFW_S1E01_S14",
+      "EFW_S1E01_S16",
+      "EFW_S1E01_S17",
+      "EFW_S1E01_S18",
+      "EFW_S1E01_S19",
+      "EFW_S1E01_S15",
+      "EFW_S1E01_S20",
+      "EFW_S1E01_S21",
+      "EFW_S1E01_EDITOR_CLOSE"
+    ]
+  }
+}

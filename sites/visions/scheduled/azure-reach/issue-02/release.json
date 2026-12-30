@@ -1,0 +1,41 @@
+{
+  "series": "azure-reach",
+  "issueNumber": 2,
+  "releaseDate": "2027-03-04",
+  "title": "Issue 02",
+  "description": "The video shows a dolphin giving a guest back a phone. What it doesn't show is Sal, who picked it up. Now half the people in line have brought the dolphin a present.",
+  "pages": 24,
+  "cover": "/images/covers/azure-reach-issue-02.jpg",
+  "pdf": "/issues/azure-reach/issue-02/azure-reach-issue-02.pdf",
+  "source": {
+    "book": "azure-reach::azure-reach-s1-e02",
+    "commit": "a78b90efcc36467f336b37960707e1292f4c63c2",
+    "units": [
+      "AZR_S1E02_COVER",
+      "AZR_S1E02_EDITOR_INTRO",
+      "AZR_S1E02_P01",
+      "AZR_S1E02_P02",
+      "AZR_S1E02_P03",
+      "AZR_S1E02_P04",
+      "AZR_S1E02_P05",
+      "AZR_S1E02_P06",
+      "AZR_S1E02_P07",
+      "AZR_S1E02_P08",
+      "AZR_S1E02_P09",
+      "AZR_S1E02_P10",
+      "AZR_S1E02_P11",
+      "AZR_S1E02_P12",
+      "AZR_S1E02_P13",
+      "AZR_S1E02_P14",
+      "AZR_S1E02_P15",
+      "AZR_S1E02_P16",
+      "AZR_S1E02_P17",
+      "AZR_S1E02_P18",
+      "AZR_S1E02_P19",
+      "AZR_S1E02_P20",
+      "AZR_S1E02_P21",
+      "AZR_S1E02_P22",
+      "AZR_S1E02_EDITOR_TEASER"
+    ]
+  }
+}

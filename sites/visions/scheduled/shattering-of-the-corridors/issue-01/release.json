@@ -1,0 +1,52 @@
+{
+  "series": "shattering-of-the-corridors",
+  "issueNumber": 1,
+  "releaseDate": "2027-09-28",
+  "title": "Issue 01: The Impossible Flaw",
+  "description": "Half the Cooperative is arriving for the celebration when Liora Virelia notices a timing error every forty-eight seconds. Then a colleague finds a convoy that arrived twice.",
+  "cover": "/images/covers/shattering-of-the-corridors-issue-01-cover.jpg",
+  "firstOfSeries": true,
+  "seriesChanges": {
+    "status": "active",
+    "developmentStatus": "Publishing",
+    "format": "Comic series / collected issues",
+    "homepage": {
+      "issue": "Issue 01",
+      "hook": "One engineer notices the clocks are wrong, and one convoy arrives twice.",
+      "cover": "/images/covers/shattering-of-the-corridors-issue-01-cover.jpg"
+    }
+  },
+  "pages": 24,
+  "pdf": "/issues/shattering-of-the-corridors/issue-01/shattering-of-the-corridors-issue-01-the-impossible-flaw.pdf",
+  "source": {
+    "book": "shattering::shattering-i01",
+    "commit": "a78b90efcc36467f336b37960707e1292f4c63c2",
+    "units": [
+      "SHAT_I01_COVER",
+      "SHAT_I01_P01",
+      "SHAT_I01_P02",
+      "SHAT_I01_P03",
+      "SHAT_I01_P04",
+      "SHAT_I01_P05",
+      "SHAT_I01_P06",
+      "SHAT_I01_P07",
+      "SHAT_I01_P08",
+      "SHAT_I01_P09",
+      "SHAT_I01_P10",
+      "SHAT_I01_P11",
+      "SHAT_I01_P12",
+      "SHAT_I01_P13",
+      "SHAT_I01_P14",
+      "SHAT_I01_P15",
+      "SHAT_I01_P16",
+      "SHAT_I01_P17",
+      "SHAT_I01_P18",
+      "SHAT_I01_P19",
+      "SHAT_I01_P20",
+      "SHAT_I01_P21",
+      "SHAT_I01_P22",
+      "SHAT_I01_P23",
+      "SHAT_I01_P24"
+    ]
+  }
+}
