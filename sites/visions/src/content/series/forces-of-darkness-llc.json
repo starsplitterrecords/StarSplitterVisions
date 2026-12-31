@@ -392,6 +392,18 @@
         "/images/pages/forces-of-darkness-llc/strip-030-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-030-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 31,
+      "title": "Grov's Vacation",
+      "releaseDate": "2026-12-31",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-031.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-031-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-031-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-031-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
