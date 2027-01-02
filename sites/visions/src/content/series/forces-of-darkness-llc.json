@@ -416,6 +416,18 @@
         "/images/pages/forces-of-darkness-llc/strip-032-panel-2.png",
         "/images/pages/forces-of-darkness-llc/strip-032-panel-3.png"
       ]
+    },
+    {
+      "pageNumber": 33,
+      "title": "Conflict Resolution",
+      "releaseDate": "2027-01-02",
+      "publicationState": "published",
+      "image": "/images/pages/forces-of-darkness-llc/strip-033.png",
+      "panelImages": [
+        "/images/pages/forces-of-darkness-llc/strip-033-panel-1.png",
+        "/images/pages/forces-of-darkness-llc/strip-033-panel-2.png",
+        "/images/pages/forces-of-darkness-llc/strip-033-panel-3.png"
+      ]
     }
   ],
   "extrasTitle": "Corporate Archives",
